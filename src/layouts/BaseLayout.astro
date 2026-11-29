@@ -111,6 +111,13 @@ const base = normalizeBase(import.meta.env.BASE_URL);
             </li>
             <li>
               <a
+                href={`${base}/play`}
+                class={`rb-nav-btn${currentPath === `${base}/play` || currentPath === `${base}/play/` ? ' is-active' : ''}`}
+                >Player</a
+              >
+            </li>
+            <li>
+              <a
                 href={`${base}/archive/mods`}
                 class={`rb-nav-btn${currentPath.includes('/archive/mods') ? ' is-active' : ''}`}
                 >Mods</a
@@ -234,6 +241,18 @@ const base = normalizeBase(import.meta.env.BASE_URL);
 
     <!-- Mobile menu toggle script -->
     <script>
+      const header = document.querySelector<HTMLElement>('.site-header');
+      if (header) {
+        const updateHeaderHeight = () => {
+          document.documentElement.style.setProperty(
+            '--site-header-height',
+            `${header.getBoundingClientRect().height}px`
+          );
+        };
+        updateHeaderHeight();
+        new ResizeObserver(updateHeaderHeight).observe(header);
+      }
+
       (function () {
         var toggle = document.getElementById('rb-mobile-toggle');
         var menu = document.getElementById('rb-mobile-menu');
@@ -262,6 +281,10 @@ const base = normalizeBase(import.meta.env.BASE_URL);
 </html>
 
 <style>
+  :global(html) {
+    scroll-padding-top: var(--site-header-height, 4rem);
+  }
+
   /* ── Header — positional wrapper (visual via .rb-header) ──── */
   .site-header {
     position: sticky;
