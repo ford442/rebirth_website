@@ -36,6 +36,7 @@ import { toUiParsedMod, toUiParsedSong } from '../types/wasm-audio-mapping';
 import { WasmInitError, INIT_FAILURE_MESSAGES } from './rbs-init-errors';
 import {
   attachAudioContextLifecycle,
+  contextNeedsUserGesture,
   createProductionAudioContext,
   type AudioContextLifecycle,
 } from './create-audio-context';
@@ -100,6 +101,21 @@ export class WasmAudioBridge {
   /** Current player status. */
   get playerStatus(): PlayerStatus {
     return this.status;
+  }
+
+  /** True while the AudioContext exists but is waiting for a user gesture to make sound. */
+  get needsUserGesture(): boolean {
+    return !!this.audioContext && contextNeedsUserGesture(this.audioContext.state);
+  }
+
+  /** Resume a gesture-suspended AudioContext. Call from a click/key handler. */
+  async resumeAudio(): Promise<void> {
+    if (!this.needsUserGesture) return;
+    try {
+      await this.audioContext?.resume();
+    } catch (err) {
+      console.warn('AudioContext resume failed:', err);
+    }
   }
 
   /** Current output volume (0.0–1.0). */

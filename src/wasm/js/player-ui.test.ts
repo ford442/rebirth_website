@@ -43,6 +43,11 @@ const h = vi.hoisted(() => {
     stop = vi.fn();
     clearMod = vi.fn();
     loadRbsFile = vi.fn((buffer: ArrayBuffer) => state.loadRbs(buffer));
+    needsUserGesture = false;
+    resumeAudio = vi.fn(() => {
+      this.needsUserGesture = false;
+      return Promise.resolve();
+    });
   }
 
   class FakeWasmBridge extends FakeBase {
@@ -78,6 +83,8 @@ const PLAYER_HTML = `
   <input id="rbsFileInput" type="file" />
   <button id="rbsBtnPlay"></button>
   <button id="rbsBtnStop"></button>
+  <button id="rbsBtnStartAudio" hidden></button>
+  <div id="rbsFallback"></div>
   <p id="rbsMessage"></p>
   <div id="rbsToastStack"></div>
   <div class="player-lcd-status"><span class="lcd-value"></span></div>
@@ -386,5 +393,66 @@ describe('dropping files', () => {
     expect(h.state.wasm[0].loadRbsFile).not.toHaveBeenCalled();
     expect(message(player)).toContain('notes.txt');
     expect(message(player)).toMatch(/\.rbs song or a \.rbm mod/);
+  });
+});
+
+describe('boot state', () => {
+  it('marks the player as booted and clears a stale watchdog error', async () => {
+    const player = document.createElement('div');
+    player.className = 'rbs-player';
+    player.innerHTML = PLAYER_HTML;
+    player.dataset.playerBoot = 'failed';
+    document.body.appendChild(player);
+
+    initPlayerUI(player);
+    await settle();
+
+    expect(player.dataset.playerBoot).toBe('ready');
+    expect($(player, '#rbsFallback').classList.contains('is-hidden')).toBe(true);
+    expect(player.dataset.playerMode).toBe('wasm');
+  });
+});
+
+describe('click-to-start-audio prompt', () => {
+  it('stays hidden when the AudioContext is already running', async () => {
+    const player = mountPlayer();
+    await settle();
+
+    expect(($(player, '#rbsBtnStartAudio') as HTMLButtonElement).hidden).toBe(true);
+    expect(player.dataset.audioSuspended).toBe('false');
+  });
+
+  it('shows while the context awaits a gesture and resumes it on click', async () => {
+    h.state.init = () => {
+      h.state.wasm[0].needsUserGesture = true;
+      return Promise.resolve();
+    };
+    const player = mountPlayer();
+    await settle();
+
+    const prompt = $(player, '#rbsBtnStartAudio') as HTMLButtonElement;
+    expect(prompt.hidden).toBe(false);
+    expect(player.dataset.audioSuspended).toBe('true');
+
+    prompt.click();
+    await settle();
+
+    expect(h.state.wasm[0].resumeAudio).toHaveBeenCalledTimes(1);
+    expect(prompt.hidden).toBe(true);
+    expect(player.dataset.audioSuspended).toBe('false');
+  });
+
+  it('any transport gesture resumes a suspended context, degraded mode included', async () => {
+    h.state.init = () => Promise.reject(new Error('boom'));
+    const player = mountPlayer();
+    // The degraded player is created during init; flag its context as suspended.
+    await settle();
+    const degraded = h.state.degraded[0];
+    degraded.needsUserGesture = true;
+    $(player, '#rbsBtnPlay').click();
+    await settle();
+
+    expect(degraded.resumeAudio).toHaveBeenCalledTimes(1);
+    expect(($(player, '#rbsBtnStartAudio') as HTMLButtonElement).hidden).toBe(true);
   });
 });

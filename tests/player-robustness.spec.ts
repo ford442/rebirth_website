@@ -143,3 +143,20 @@ test.describe('loading a song', () => {
     await expect(page.locator('#rbsMetaTitle')).toHaveText('—');
   });
 });
+
+test.describe('player script that never arrives', () => {
+  test('shows an error instead of sitting on WASM PENDING', async ({ page }) => {
+    // Dev serves the script as RbsPlayer.astro?astro&type=script…, the build
+    // as RbsPlayer.astro_astro_type_script_….js; refuse both.
+    await page.route(/RbsPlayer\.astro(\?astro&type=script|_astro_type_script)/, (route) =>
+      route.fulfill({ status: 404, body: '' })
+    );
+    await page.goto('/rebirth_website/play');
+
+    const player = page.locator('.rbs-player[data-player-boot="failed"]');
+    await expect(player).toBeVisible({ timeout: 30_000 });
+    await expect(player.locator('#rbsFallbackHeadline')).toHaveText('Player failed to load');
+    await expect(player.locator('.player-led')).toContainText('ERROR');
+    await expect(player.locator('#rbsBtnPlay')).toBeDisabled();
+  });
+});
