@@ -140,7 +140,7 @@ All internal links must use `${import.meta.env.BASE_URL}` because the site is de
 ## Deployment & Site Configuration
 
 - **Site**: Deployed to GitHub Pages at `https://ford442.github.io/rebirth_website`
-- **Base path**: `/rebirth_website` (configured in `astro.config.mjs`)
+- **Base path**: `/rebirth_website` by default; override with `BASE_PATH` (and `SITE_URL`) at build time — see `site.config.mjs`
 - **Build output**: `dist/` directory (ignored in git)
 
 ## Contributing Workflow

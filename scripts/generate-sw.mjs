@@ -4,10 +4,11 @@
  * Astro 6 does not trigger vite-plugin-pwa closeBundle; run this post-build.
  */
 import { generateSW } from 'workbox-build';
-import { createPwaOptions, PWA_BASE } from '../pwa.config.mjs';
+import { createPwaOptions } from '../pwa.config.mjs';
+import { SITE_BASE_SLASH } from '../site.config.mjs';
 
 const opts = createPwaOptions();
-const basePrefix = PWA_BASE.endsWith('/') ? PWA_BASE : `${PWA_BASE}/`;
+const basePrefix = SITE_BASE_SLASH;
 
 const result = await generateSW({
   ...opts.workbox,
