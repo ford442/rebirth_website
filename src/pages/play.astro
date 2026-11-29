@@ -6,6 +6,7 @@ import RbsPlayer from '../components/RbsPlayer.astro';
 import { resolveArchivePlaybackUrl } from '../lib/archive-urls';
 import { normalizeBase } from '../lib/url';
 import ArchivePinControl from '../components/ArchivePinControl.astro';
+import { toPlayerDemos } from '../data/demo-songs';
 
 /** Server-side query parsing for SSR title/description */
 const srcParam = Astro.url.searchParams.get('src');
@@ -45,7 +46,11 @@ const pageLabel =
       </p>
 
       <ArchivePinControl />
-      <RbsPlayer title="ARCHIVE PREVIEW" src={resolvedSrc ?? undefined} demos={[]} />
+      <RbsPlayer
+        title="ARCHIVE PREVIEW"
+        src={resolvedSrc ?? undefined}
+        demos={toPlayerDemos(siteBase)}
+      />
     </div>
   </div>
 </BaseLayout>
