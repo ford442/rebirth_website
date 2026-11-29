@@ -3,6 +3,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { SITE_BASE_SLASH, escapeRegExp } from './site.config.mjs';
 
 /**
  * Cache name for the WASM runtime cache, keyed by the content of the glue and
@@ -27,12 +28,9 @@ export function wasmCacheName() {
   return found ? `rb338-wasm-${hash.digest('hex').slice(0, 12)}` : 'rb338-wasm-dev';
 }
 
-/** @type {string} Must match astro.config.mjs `base`. */
-export const PWA_BASE = '/rebirth_website';
-
 /** @returns {VitePWAOptions} */
 export function createPwaOptions() {
-  const base = PWA_BASE.endsWith('/') ? PWA_BASE : `${PWA_BASE}/`;
+  const base = SITE_BASE_SLASH;
 
   return {
     registerType: 'prompt',
@@ -80,10 +78,10 @@ export function createPwaOptions() {
     workbox: {
       globPatterns: ['**/*.{html,css,js,svg,png,ico,json,wasm,woff2,woff,txt,webmanifest}'],
       navigateFallback: `${base}offline/index.html`,
-      navigateFallbackDenylist: [/^\/rebirth_website\/api\//, /\/[^/?]+\.[^/]+$/],
+      navigateFallbackDenylist: [new RegExp(`^${escapeRegExp(base)}api/`), /\/[^/?]+\.[^/]+$/],
       runtimeCaching: [
         {
-          urlPattern: ({ url }) => url.pathname.startsWith('/rebirth_website/wasm/'),
+          urlPattern: ({ url }) => url.pathname.startsWith(`${base}wasm/`),
           handler: 'CacheFirst',
           options: {
             // Immutable within one build, so CacheFirst is safe — see wasmCacheName().
@@ -100,8 +98,7 @@ export function createPwaOptions() {
         },
         {
           urlPattern: ({ url }) =>
-            url.pathname.startsWith('/rebirth_website/archive/rbs-songs/') &&
-            url.pathname.endsWith('.rbs'),
+            url.pathname.startsWith(`${base}archive/rbs-songs/`) && url.pathname.endsWith('.rbs'),
           handler: 'CacheFirst',
           options: {
             cacheName: 'rb338-demo-songs',
@@ -115,7 +112,7 @@ export function createPwaOptions() {
           },
         },
         {
-          urlPattern: ({ url }) => url.pathname === '/rebirth_website/data/archive-core.json',
+          urlPattern: ({ url }) => url.pathname === `${base}data/archive-core.json`,
           handler: 'CacheFirst',
           options: {
             cacheName: 'rb338-data-json',
@@ -129,7 +126,7 @@ export function createPwaOptions() {
           },
         },
         {
-          urlPattern: ({ url }) => url.pathname.startsWith('/rebirth_website/data/'),
+          urlPattern: ({ url }) => url.pathname.startsWith(`${base}data/`),
           handler: 'CacheFirst',
           options: {
             cacheName: 'rb338-data-json',

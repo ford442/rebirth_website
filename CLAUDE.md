@@ -117,7 +117,9 @@ Apply theme via semantic class names: `rb-header`, `rb-nav`, `rb-logo`, `rb-pane
 ### Deployment
 
 - **GitHub Pages**: `https://ford442.github.io/rebirth_website`
-- **Base path**: `/rebirth_website` (in `astro.config.mjs`)
+- **Base path**: `/rebirth_website` by default. `site.config.mjs` reads `BASE_PATH` / `SITE_URL` at build time and feeds `astro.config.mjs`, `pwa.config.mjs` and `scripts/generate-sw.mjs`, so one environment covers the build and the service worker. Never hardcode the base elsewhere.
+- **Other hosts** (e.g. `deploy.py` → `https://test.1ink.us/rb338/`): build with `BASE_PATH=/rb338/ SITE_URL=https://test.1ink.us npm run build`, then upload `dist/`. A build made for one base 404s every asset and link under another.
+- **404s**: `src/pages/404.astro` builds `dist/404.html`; point the web server's `ErrorDocument 404` at `<base>/404.html` (e.g. `/rb338/404.html`).
 - **Build output**: `dist/` directory (git-ignored)
 
 ## Contributing Workflow
