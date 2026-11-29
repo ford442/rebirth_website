@@ -24,6 +24,12 @@ test.describe('WASM audio engine (preview / GitHub Pages parity)', () => {
 
     expect(isolation).toBe(true);
 
+    await expect(page.locator('.rbs-player')).toHaveAttribute('data-player-mode', 'wasm', {
+      timeout: 30_000,
+    });
+    await expect(page.locator('#wasm-status')).toHaveText('WASM READY');
+    await expect(page.locator('#terminal-wasm-status')).toHaveText('ready');
+
     await page.waitForFunction(() => !!(window as any).WasmAudioBridge, null, {
       timeout: 5000,
     });
