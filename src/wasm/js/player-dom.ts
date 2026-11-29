@@ -14,6 +14,8 @@ export interface PlayerDom {
   btnPlay: HTMLButtonElement | null;
   btnStop: HTMLButtonElement | null;
   btnLoad: HTMLButtonElement | null;
+  /** "Click to start audio" prompt, shown while the AudioContext awaits a user gesture. */
+  btnStartAudio: HTMLButtonElement | null;
   metaEl: HTMLElement | null;
   metaTitle: HTMLElement | null;
   metaAuthor: HTMLElement | null;
@@ -84,6 +86,7 @@ export function queryPlayerDom(playerEl: HTMLElement): PlayerDom {
     btnPlay: playerEl.querySelector('#rbsBtnPlay'),
     btnStop: playerEl.querySelector('#rbsBtnStop'),
     btnLoad: playerEl.querySelector('#rbsBtnLoad'),
+    btnStartAudio: playerEl.querySelector('#rbsBtnStartAudio'),
     metaEl: playerEl.querySelector('#rbsMeta'),
     metaTitle: playerEl.querySelector('#rbsMetaTitle'),
     metaAuthor: playerEl.querySelector('#rbsMetaAuthor'),

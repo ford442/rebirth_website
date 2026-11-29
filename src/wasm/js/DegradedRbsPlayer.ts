@@ -13,6 +13,7 @@ import type { InitFailureReason } from './rbs-init-errors';
 import { sniffRbsMetadata } from './RbsMetadataSniffer';
 import {
   attachAudioContextLifecycle,
+  contextNeedsUserGesture,
   createProductionAudioContext,
   type AudioContextLifecycle,
 } from './create-audio-context';
@@ -49,6 +50,21 @@ export class DegradedRbsPlayer {
 
   get playerStatus(): PlayerStatus {
     return this.status;
+  }
+
+  /** True while the AudioContext exists but is waiting for a user gesture to make sound. */
+  get needsUserGesture(): boolean {
+    return !!this.audioContext && contextNeedsUserGesture(this.audioContext.state);
+  }
+
+  /** Resume a gesture-suspended AudioContext. Call from a click/key handler. */
+  async resumeAudio(): Promise<void> {
+    if (!this.needsUserGesture) return;
+    try {
+      await this.audioContext?.resume();
+    } catch (err) {
+      console.warn('AudioContext resume failed:', err);
+    }
   }
 
   get isReady(): boolean {

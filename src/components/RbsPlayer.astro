@@ -11,7 +11,6 @@
 import { DRUM_HITS } from '../wasm/js/player-step-edit';
 import { midiNoteName } from '../wasm/js/player-studio';
 import HardwarePanel from './ui/HardwarePanel.astro';
-import Led from './ui/Led.astro';
 import Lcd from './ui/Lcd.astro';
 
 export interface Props {
@@ -57,8 +56,17 @@ const DRUM_CHOICES = DRUM_HITS.map((hit) => ({ key: hit.key, label: hit.label })
       <Lcd label="STATUS" value="IDLE" size="sm" class="player-lcd-status" />
       <Lcd label="BPM" value="---" size="sm" class="player-lcd-bpm" />
       <Lcd label="BAR" value="--" size="sm" class="player-lcd-bar" />
-      <Led status="pending" label="WASM PENDING" class="player-led" />
+      <!-- Not <Led>: the transport rewrites .rb-led__label as the engine state changes. -->
+      <span class="rb-led rb-led--pending player-led" role="status">
+        <span class="rb-led__dot"></span>
+        <span class="rb-led__label">WASM PENDING</span>
+      </span>
     </div>
+
+    <!-- Browsers keep an AudioContext suspended until a user gesture. -->
+    <button class="player-start-audio" id="rbsBtnStartAudio" type="button" hidden>
+      <span aria-hidden="true">🔊</span> Click to start audio
+    </button>
 
     <!-- Drop zone / file input -->
     <div class="player-dropzone" id="rbsDropZone">
@@ -547,6 +555,28 @@ const DRUM_CHOICES = DRUM_HITS.map((hit) => ({ key: hit.key, label: hit.label })
     background-size: cover;
     background-position: center;
     border-radius: 6px;
+  }
+
+  .player-start-audio {
+    align-self: flex-start;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--rb-amber);
+    border-radius: 4px;
+    background: rgba(255, 176, 0, 0.12);
+    color: var(--rb-amber);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .player-start-audio[hidden] {
+    display: none;
+  }
+
+  .player-start-audio:hover {
+    background: rgba(255, 176, 0, 0.22);
   }
 
   /* Status row */
@@ -1275,6 +1305,81 @@ const DRUM_CHOICES = DRUM_HITS.map((hit) => ({ key: hit.key, label: hit.label })
   }
 </style>
 
+<!--
+  Boot watchdog. Plain inline JS so it still runs when the bundled player
+  module below cannot be fetched (wrong base path, blocked asset, offline):
+  instead of sitting on "WASM PENDING" forever, the player shows an error.
+  initPlayerUI() sets data-player-boot="ready" and clears this state if the
+  module turns up late.
+-->
+<script is:inline>
+  (() => {
+    if (window.__rbsPlayerWatchdog) return;
+    window.__rbsPlayerWatchdog = true;
+    const BOOT_TIMEOUT_MS = 20000;
+
+    const showBootFailure = (playerEl, detail) => {
+      if (playerEl.dataset.playerBoot === 'failed') return;
+      playerEl.dataset.playerBoot = 'failed';
+      const fallback = playerEl.querySelector('#rbsFallback');
+      if (fallback) {
+        fallback.classList.remove('is-hidden');
+        fallback.dataset.failureReason = 'player-script-failed';
+      }
+      const headline = playerEl.querySelector('#rbsFallbackHeadline');
+      if (headline) headline.textContent = 'Player failed to load';
+      const detailEl = playerEl.querySelector('#rbsFallbackDetail');
+      if (detailEl) detailEl.textContent = detail;
+      const mode = playerEl.querySelector('#rbsFallbackMode');
+      if (mode) mode.textContent = 'Reload the page to try again.';
+      const lcd = playerEl.querySelector('.player-lcd-status .lcd-value');
+      if (lcd) lcd.textContent = 'ERR';
+      const led = playerEl.querySelector('.player-led');
+      if (led) {
+        led.className = 'rb-led rb-led--offline player-led';
+        const label = led.querySelector('.rb-led__label');
+        if (label) label.textContent = 'ERROR';
+      }
+      const message = playerEl.querySelector('#rbsMessage');
+      if (message)
+        message.textContent = 'Playback engine unavailable — the player script did not load.';
+    };
+
+    const failUnbooted = (detail) => {
+      document
+        .querySelectorAll('.rbs-player:not([data-player-boot])')
+        .forEach((el) => showBootFailure(el, detail));
+    };
+
+    // A <script src> that 404s fires a non-bubbling error event at the element.
+    window.addEventListener(
+      'error',
+      (event) => {
+        const target = event.target;
+        if (target instanceof HTMLScriptElement && target.src) {
+          failUnbooted(`The player script could not be loaded (${target.src}).`);
+        }
+      },
+      true
+    );
+
+    document.addEventListener('rb:player-boot-failed', (event) => {
+      if (event.target instanceof HTMLElement) {
+        const reason = event.detail && event.detail.message;
+        showBootFailure(
+          event.target,
+          `The player script failed to start${reason ? `: ${reason}` : '.'}`
+        );
+      }
+    });
+
+    window.setTimeout(
+      () => failUnbooted('The player script did not start in time (missing or blocked asset).'),
+      BOOT_TIMEOUT_MS
+    );
+  })();
+</script>
+
 <script>
   // Engine wiring lives in TypeScript — this script only bootstraps the UI.
   import { initPlayerUI, type DemoSong } from '../wasm/js/player-ui';
@@ -1286,10 +1391,21 @@ const DRUM_CHOICES = DRUM_HITS.map((hit) => ({ key: hit.key, label: hit.label })
     } catch {
       demos = [];
     }
-    initPlayerUI(playerEl, {
-      demos,
-      initialSrc: playerEl.dataset.src || undefined,
-      autoplay: playerEl.dataset.autoplay === 'true',
-    });
+    try {
+      initPlayerUI(playerEl, {
+        demos,
+        initialSrc: playerEl.dataset.src || undefined,
+        autoplay: playerEl.dataset.autoplay === 'true',
+      });
+    } catch (err) {
+      console.error('Player UI failed to initialise:', err);
+      delete playerEl.dataset.playerBoot;
+      playerEl.dispatchEvent(
+        new CustomEvent('rb:player-boot-failed', {
+          bubbles: true,
+          detail: { message: err instanceof Error ? err.message : String(err) },
+        })
+      );
+    }
   });
 </script>

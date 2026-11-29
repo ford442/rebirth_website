@@ -54,6 +54,15 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
 
   const dom = queryPlayerDom(playerEl);
 
+  // The inline boot watchdog in RbsPlayer.astro flags the player as failed
+  // when this module has not arrived in time. It has now — clear that state;
+  // init below repaints the LED/LCD.
+  if (playerEl.dataset.playerBoot === 'failed') {
+    dom.fallbackEl?.classList.add('is-hidden');
+    if (dom.fallbackEl) dom.fallbackEl.dataset.failureReason = '';
+  }
+  playerEl.dataset.playerBoot = 'ready';
+
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reducedMotion) playerEl.classList.add('player--reduced-motion');
 
@@ -81,8 +90,18 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
     playerEl.dataset.playerMode = mode;
   }
 
+  /** Show the "click to start audio" prompt only while the context is gesture-suspended. */
+  function refreshAudioPrompt() {
+    const needsGesture = bridge.needsUserGesture;
+    playerEl.dataset.audioSuspended = needsGesture ? 'true' : 'false';
+    if (dom.btnStartAudio) dom.btnStartAudio.hidden = !needsGesture;
+  }
+
   function markUserGesture() {
     userGestureGranted = true;
+    if (bridge.needsUserGesture) {
+      void bridge.resumeAudio().then(refreshAudioPrompt);
+    }
     if (pendingAutoplay && songLoaded && bridge.playerStatus === 'ready') {
       pendingAutoplay = false;
       bridge.play();
@@ -631,6 +650,13 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
     });
   }
 
+  dom.btnStartAudio?.addEventListener('click', () => {
+    markUserGesture();
+    transport.setMessage(
+      songLoaded ? 'Audio started — press Play.' : 'Audio started — load a song to preview.'
+    );
+  });
+
   transport.attachEvents();
   studio.attachEvents();
 
@@ -656,6 +682,7 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
     if (!demos.length && dom.btnDemoLoad) dom.btnDemoLoad.disabled = false;
     if (!demos.length)
       transport.setMessage('Degraded mode — drop an .rbs file to inspect metadata.');
+    refreshAudioPrompt();
   }
 
   /**
@@ -699,6 +726,7 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
         transport.setMessage('No demos configured — drop an .rbs file to preview.');
 
       pendingPatch = readPatchFromSearch(window.location.search);
+      refreshAudioPrompt();
     } catch (err) {
       console.error('WASM init failed:', err);
       const failure = classifyInitError(err);
