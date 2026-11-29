@@ -3,7 +3,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArchiveQuickAccess from '../components/ArchiveQuickAccess.astro';
 import HardwarePanel from '../components/ui/HardwarePanel.astro';
-import Led from '../components/ui/Led.astro';
 import Knob from '../components/ui/Knob.astro';
 import StepButton from '../components/ui/StepButton.astro';
 import ActionButton from '../components/ui/ActionButton.astro';
@@ -11,7 +10,6 @@ import RbsPlayer from '../components/RbsPlayer.astro';
 import ModCard from '../components/ModCard.astro';
 import { songCollections } from '../data/song-collections';
 import { normalizeBase } from '../lib/url';
-import { getWasmBuildStatus } from '../lib/wasm-build-status';
 import { DEMO_BY_ID, demoSongUrl, toPlayerDemos } from '../data/demo-songs';
 import {
   formatStatRange,
@@ -61,7 +59,6 @@ interface InspirationLink {
 }
 
 const base = normalizeBase(import.meta.env.BASE_URL);
-const wasmBuild = getWasmBuildStatus();
 
 /* ── Data ──────────────────────────────────────────────────────── */
 
@@ -307,11 +304,19 @@ const kickPattern = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0];
       </div>
       <div class="homepage-hero__meta">
         <div class="master-leds">
-          <Led status="online" label="ARCHIVE ONLINE" />
-          <Led
-            status={wasmBuild.ready ? 'online' : 'pending'}
-            label={wasmBuild.ready ? 'WASM READY' : 'WASM PENDING'}
-          />
+          <span
+            id="archive-status"
+            class="rb-led rb-led--pending"
+            data-index-url={`${base}/rbs-manifest.json`}
+            title="Status of the archive index, not external download hosts"
+            aria-live="polite"
+            ><span class="rb-led__dot"></span><span class="rb-led__label"
+              >ARCHIVE INDEX PENDING</span
+            ></span
+          >
+          <span id="wasm-status" class="rb-led rb-led--pending" aria-live="polite"
+            ><span class="rb-led__dot"></span><span class="rb-led__label">WASM PENDING</span></span
+          >
         </div>
         <div class="master-stats" aria-label="Archive stats">
           <div
@@ -542,12 +547,12 @@ const kickPattern = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0];
                 <pre
                   aria-label="System status terminal"
                   class="rb-terminal__body"><code>$ rb338 --status
-<span class="t-green">▶ ARCHIVE ONLINE</span>
+<span id="terminal-archive-status" class="t-dim">▶ ARCHIVE INDEX PENDING</span>
   est    : <span class="t-amber">1997</span>
   songs  : <span class="t-green">{formatStatRange(totalSongsIndexed)}</span>
   mods   : <span class="t-green">{formatStatRange(totalMods)}</span>
   version: <span class="t-amber">{latestVersion}</span>
-  wasm   : <span class={wasmBuild.ready ? 't-green' : 't-dim'}>{wasmBuild.ready ? 'ready' : 'pending'}</span>
+  wasm   : <span id="terminal-wasm-status" class="t-dim">pending</span>
 
 $ rb338 --formats
   *.rbs  — ReBirth Song file
@@ -790,6 +795,78 @@ $ _<span class="cursor-blink">█</span></code></pre>
   <div class="mobile-action-bar-spacer" aria-hidden="true"></div>
 
   <script>
+    const archiveStatus = document.getElementById('archive-status');
+    const wasmStatus = document.getElementById('wasm-status');
+    const terminalArchive = document.getElementById('terminal-archive-status');
+    const terminalWasm = document.getElementById('terminal-wasm-status');
+    const player = document.querySelector<HTMLElement>('.rbs-player');
+
+    function updateStatus(
+      badge: HTMLElement | null,
+      terminal: HTMLElement | null,
+      label: string,
+      terminalLabel: string,
+      state: 'online' | 'pending' | 'offline'
+    ) {
+      if (badge) {
+        badge.classList.remove('rb-led--online', 'rb-led--pending', 'rb-led--offline');
+        badge.classList.add(`rb-led--${state}`);
+        const text = badge.querySelector('.rb-led__label');
+        if (text) text.textContent = label;
+      }
+      if (terminal) {
+        terminal.textContent = terminalLabel;
+        terminal.className = state === 'online' ? 't-green' : 't-dim';
+      }
+    }
+
+    function updateWasmStatus() {
+      const state =
+        player?.dataset.playerBoot === 'failed' ||
+        player?.dataset.playerMode?.startsWith('degraded')
+          ? 'offline'
+          : player?.dataset.playerMode === 'wasm'
+            ? 'online'
+            : 'pending';
+      const label = state === 'online' ? 'READY' : state === 'offline' ? 'UNAVAILABLE' : 'PENDING';
+      updateStatus(wasmStatus, terminalWasm, `WASM ${label}`, label.toLowerCase(), state);
+    }
+
+    if (player) {
+      new MutationObserver(updateWasmStatus).observe(player, {
+        attributes: true,
+        attributeFilter: ['data-player-mode', 'data-player-boot'],
+      });
+    }
+    updateWasmStatus();
+
+    const indexUrl = archiveStatus?.dataset.indexUrl;
+    if (indexUrl) {
+      fetch(indexUrl)
+        .then(async (response) => {
+          if (!response.ok) throw new Error('Archive index unavailable');
+          const data: unknown = await response.json();
+          if (!data || typeof data !== 'object' || !('archive' in data) || !('collections' in data))
+            throw new Error('Invalid archive index');
+          updateStatus(
+            archiveStatus,
+            terminalArchive,
+            'ARCHIVE INDEX ONLINE',
+            '▶ ARCHIVE INDEX ONLINE',
+            'online'
+          );
+        })
+        .catch(() => {
+          updateStatus(
+            archiveStatus,
+            terminalArchive,
+            'ARCHIVE INDEX UNAVAILABLE',
+            '▶ ARCHIVE INDEX UNAVAILABLE',
+            'offline'
+          );
+        });
+    }
+
     (function () {
       function updateMobileAccordions() {
         const narrow = window.matchMedia('(max-width: 767px)').matches;

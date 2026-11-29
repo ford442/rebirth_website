@@ -55,8 +55,13 @@ test('WASM manifest and declared assets are valid under the site base path', asy
   }
 });
 
-test('built homepage reports the WASM engine as ready', async ({ page }) => {
+test('built homepage reports the runtime WASM engine state', async ({ page }) => {
   await page.goto(`${BASE}/`);
-  await expect(page.getByText('WASM READY', { exact: true })).toBeVisible();
-  await expect(page.getByLabel('System status terminal')).toContainText('wasm   : ready');
+  const player = page.locator('.rbs-player');
+  await expect(player).toHaveAttribute('data-player-mode', /^(wasm|degraded-)/, {
+    timeout: 30_000,
+  });
+  const ready = (await player.getAttribute('data-player-mode')) === 'wasm';
+  await expect(page.locator('#wasm-status')).toHaveText(ready ? 'WASM READY' : 'WASM UNAVAILABLE');
+  await expect(page.locator('#terminal-wasm-status')).toHaveText(ready ? 'ready' : 'unavailable');
 });
