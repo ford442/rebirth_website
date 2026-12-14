@@ -59,6 +59,7 @@ Minimised or raw crashing inputs from the libFuzzer targets (see
 | ----------------------------------- | --------------------- | -------------------------------------------------------------- |
 | `fuzz/roundtrip-mixr-level-255.rbs` | `fuzz_rbs_roundtrip`  | MIXR level byte 0xff parsed as 2.0; the save clamped it to 1.0 |
 | `fuzz/roundtrip-blank-v1-title.rbs` | `fuzz_rbs_roundtrip`  | all-space v1 title parsed, but its v2 save did not             |
+| `fuzz/roundtrip-duplicate-808-chunk.rbs` | `fuzz_rbs_roundtrip` | two `808 ` chunks gave duplicate pattern slots; the save dropped the second set |
 | `fuzz/msadpcm-delta-overflow.wav`   | `fuzz_sample_decoder` | signed overflow in dr_wav's MS-ADPCM step (patched)            |
 
 The raw bytes are vendored as `*.b64` next to each fixture (GitHub text-safe).
