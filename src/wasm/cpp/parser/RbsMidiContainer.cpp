@@ -183,7 +183,7 @@ bool RbsParser::parseMidiContainer(const uint8_t* data, size_t size, ParsedSong&
     off += kCompSize;
   }
 
-  m_seenTb303A = false;
+  m_seenDevice.fill(false);
 
   struct V1DeviceSpec {
     const char* label;

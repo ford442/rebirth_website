@@ -16,6 +16,8 @@
 #include <cmath>
 #include <cstring>
 #include <fstream>
+#include <set>
+#include <tuple>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -770,6 +772,28 @@ TEST_CASE("Fuzz regression: a knob byte past 127 survives a save unchanged") {
     CHECK(dev.level <= 1.0f);
     CHECK(dev.pan <= 1.0f);
   }
+  RbsWriter writer;
+  auto bytes = writer.write(song);
+  REQUIRE(bytes.has_value());
+  RbsParser parser;
+  auto reloaded = parser.parse(bytes->data(), bytes->size());
+  REQUIRE(reloaded.has_value());
+  CHECK(semanticDifference(song, *reloaded) == "");
+}
+
+TEST_CASE("Fuzz regression: a repeated device chunk keeps one entry per pattern slot") {
+  // fuzz_rbs_roundtrip: two `808 ` chunks appended 64 patterns, 32 of them
+  // duplicate (device, bank, index) slots. The writer and sequencer take the
+  // first match, so the save silently dropped the second set. A repeated
+  // chunk is now skipped (first wins).
+  const ParsedSong song = loadFixture("fuzz/roundtrip-duplicate-808-chunk.rbs");
+  std::set<std::tuple<int, int, int>> slots;
+  for (const Pattern& p : song.patterns) {
+    CHECK(slots.insert({static_cast<int>(p.deviceId), p.bank, p.patternIndex}).second);
+  }
+  const ParsedSong reference = loadFixture("standard-rebirth.rbs");
+  CHECK(song.patterns.size() == reference.patterns.size());
+  CHECK(semanticDifference(song, reference) == "");
   RbsWriter writer;
   auto bytes = writer.write(song);
   REQUIRE(bytes.has_value());

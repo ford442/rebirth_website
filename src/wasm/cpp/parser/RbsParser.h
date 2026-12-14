@@ -65,7 +65,7 @@ public:
 private:
   std::string m_error;
   int m_catDepth = 0;
-  bool m_seenTb303A = false;
+  std::array<bool, NUM_DEVICES> m_seenDevice{};
   size_t m_trakIndex = 0;
   uint32_t m_maxTrakPosition = 0;
   std::array<std::vector<std::pair<uint32_t, uint8_t>>, NUM_DEVICES>

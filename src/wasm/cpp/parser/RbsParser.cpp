@@ -158,7 +158,7 @@ std::optional<ParsedSong> RbsParser::parse(const uint8_t* data, size_t size) {
 
 std::optional<ParsedSong> RbsParser::parse(std::span<const uint8_t> buffer) {
   clearError();
-  m_seenTb303A = false;
+  m_seenDevice.fill(false);
   m_catDepth = 0;
   m_trakIndex = 0;
   m_maxTrakPosition = 0;
@@ -558,13 +558,14 @@ bool RbsParser::parseDeviceChunk(DeviceId primaryId, DeviceId secondaryId,
   // Decide which device slot this chunk belongs to. The first TB-303 chunk
   // is 303-A, the second is 303-B; 808/909 are unique.
   DeviceId targetId = primaryId;
-  if (primaryId == DeviceId::TB303_A) {
-    if (m_seenTb303A) {
-      targetId = secondaryId;
-    } else {
-      m_seenTb303A = true;
-    }
+  if (primaryId == DeviceId::TB303_A && m_seenDevice[static_cast<int>(primaryId)]) {
+    targetId = secondaryId;
   }
+  // First wins: a repeated chunk for a slot already filled (a second 808,
+  // a third 303) is skipped, so ParsedSong::patterns holds one entry per
+  // (device, bank, index). The writer and sequencer take the first match too.
+  if (m_seenDevice[static_cast<int>(targetId)]) return true;
+  m_seenDevice[static_cast<int>(targetId)] = true;
 
   const bool is303 = (targetId == DeviceId::TB303_A ||
                       targetId == DeviceId::TB303_B);
@@ -645,13 +646,14 @@ bool RbsParser::parseV1DeviceChunk(DeviceId primaryId, DeviceId secondaryId,
                                    size_t slotSize, size_t headerSize,
                                    bool is303, bool lengthAtZero) {
   DeviceId targetId = primaryId;
-  if (primaryId == DeviceId::TB303_A) {
-    if (m_seenTb303A) {
-      targetId = secondaryId;
-    } else {
-      m_seenTb303A = true;
-    }
+  if (primaryId == DeviceId::TB303_A && m_seenDevice[static_cast<int>(primaryId)]) {
+    targetId = secondaryId;
   }
+  // First wins: a repeated chunk for a slot already filled (a second 808,
+  // a third 303) is skipped, so ParsedSong::patterns holds one entry per
+  // (device, bank, index). The writer and sequencer take the first match too.
+  if (m_seenDevice[static_cast<int>(targetId)]) return true;
+  m_seenDevice[static_cast<int>(targetId)] = true;
 
   if (size < labelSkip + headerSize + 32 * slotSize) {
     m_error = "v1 device block too small for state + 32 pattern slots";

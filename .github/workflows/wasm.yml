@@ -31,7 +31,7 @@ env:
 jobs:
   build-wasm:
     name: Build shipping site and test WASM
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
       contents: read
@@ -118,7 +118,7 @@ jobs:
     name: Deploy GitHub Pages
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     needs: build-wasm
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
@@ -135,7 +135,7 @@ jobs:
     name: Smoke-test deployed site
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     needs: github-pages
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions: {}
 
     steps:
@@ -164,3 +164,29 @@ jobs:
           check_url "$base/wasm/rbsParser.js"
           check_url "$base/wasm/rbsParser.wasm"
           check_url "$base/wasm/rbsWorklet.js"
+
+  report-failure:
+    name: Open or update a tracking issue
+    if: always() && github.event_name == 'schedule' && contains(needs.*.result, 'failure')
+    needs: [build-wasm, github-pages, smoke]
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+    steps:
+      - name: Open or update the scheduled-failure issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          WORKFLOW: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          label=scheduled-failure
+          title="Scheduled run failing: $WORKFLOW"
+          gh label create "$label" --color B60205 --description "A scheduled workflow failed" 2>/dev/null || true
+          body="$(printf 'The scheduled `%s` run failed: %s' "$WORKFLOW" "$RUN_URL")"
+          existing="$(gh issue list --label "$label" --state open --search "$title in:title" --json number --jq '.[0].number')"
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "$title" --label "$label" --body "$body"
+          fi
