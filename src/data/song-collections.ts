@@ -69,6 +69,7 @@ export const songCollections: Record<SongCollectionKey, SongSection> = {
       { name: 'Color X', path: 'Other_Collections/Color X', count: 30 },
       { name: 'Euro Pack', path: 'Other_Collections/Euro Pack', count: 24 },
       { name: 'Freestyle Pack', path: 'Other_Collections/Freestyle Pack', count: 22 },
+      { name: 'RB Songs', path: 'Other_Collections/RB-Songs', count: 179 },
       { name: 'Rotorkopf 2', path: 'Other_Collections/Rotorkopf 2', count: 19 },
       { name: 'Saturday Morning', path: 'Other_Collections/Saturday Morning', count: 16 },
     ],

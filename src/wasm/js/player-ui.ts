@@ -287,7 +287,7 @@ export function initPlayerUI(playerEl: HTMLElement, options: PlayerUIOptions = {
   /**
    * "Skin the player" — swaps `.rbs-player`'s background for the loaded
    * mod's own extracted panel art, when this build has one for it (see
-   * `scripts/extract-rbm-skins.py`; most of the 367-mod corpus has none
+   * `scripts/extract-rbm-skins.py`; most of the 399-mod corpus has none
    * yet). Toggling never touches audio — it is a CSS-only background swap.
    */
   let currentSkinUrl: string | null = null;

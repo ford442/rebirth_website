@@ -37,6 +37,14 @@
       "tags": ["campaign", "dnb", "version-controlled"]
     },
     {
+      "filename": "AcidGlyph.rbm",
+      "title": "Acid Glyph",
+      "author": "RBMForge",
+      "year": null,
+      "description": "Flat acid-yellow skin with a short, strange synthesised kit: FM toms and congas, ratchet claps and one-bit hats.",
+      "tags": ["acid", "electronic"]
+    },
+    {
       "filename": "Alpha Jungle 2.rbm",
       "title": "Alpha Jungle 2",
       "author": "Unknown",
@@ -58,6 +66,14 @@
       "year": null,
       "description": "Third Alpha-series mod build preserved in the peff.com archive.",
       "tags": ["experimental", "community-classic", "version-controlled"]
+    },
+    {
+      "filename": "AlpJunUV.rbm",
+      "title": "AlpJunUV",
+      "author": "Unknown",
+      "year": null,
+      "description": "Samples from the Alpha Jungle Mod v1.5 plus some new material.",
+      "tags": ["dnb"]
     },
     {
       "filename": "Aluwerk.rbm",
@@ -109,6 +125,13 @@
       "author": "Unknown",
       "year": null,
       "tags": ["ambient"]
+    },
+    {
+      "filename": "Audio.rbm",
+      "title": "Audio",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["experimental"]
     },
     {
       "filename": "Axiom(b2).rbm",
@@ -198,12 +221,33 @@
       "tags": ["beta", "experimental"]
     },
     {
+      "filename": "Black_Steel.rbm",
+      "title": "Black Steel",
+      "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "Black_Steel_2.rbm",
+      "title": "Black Steel 2",
+      "author": "Unknown",
+      "year": null,
+      "tags": ["version-controlled"]
+    },
+    {
       "filename": "bLADErUNNER.rbm",
       "title": "Blade Runner",
       "author": "Unknown",
       "year": null,
       "description": "Film-inspired mod with noir sci-fi visuals and atmospheric drum textures.",
       "tags": ["themed", "sci-fi", "ambient"]
+    },
+    {
+      "filename": "Bluelight.rbm",
+      "title": "Bluelight",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["experimental"]
     },
     {
       "filename": "BLUENOTE.rbm",
@@ -247,6 +291,13 @@
       "author": "Unknown",
       "year": null,
       "tags": ["experimental", "version-controlled"]
+    },
+    {
+      "filename": "Chrome.rbm",
+      "title": "Chrome",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["metallic"]
     },
     {
       "filename": "Circuit.rbm",
@@ -499,8 +550,23 @@
       "tags": ["funk", "community-classic"]
     },
     {
+      "filename": "Futuregrapher 707 Mod.rbm",
+      "title": "707 Mod",
+      "author": "Futuregrapher",
+      "year": null,
+      "description": "The standard ReBirth kit with a TR-707 in place of the 909.",
+      "tags": ["707", "hardware-emulation"]
+    },
+    {
       "filename": "Gaia.rbm",
       "title": "Gaia",
+      "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "Ghoster PatchE.rbm",
+      "title": "Ghoster PatchE",
       "author": "Unknown",
       "year": null,
       "tags": ["experimental"]
@@ -866,6 +932,13 @@
       "tags": ["techno", "trance", "community-classic", "version-controlled"]
     },
     {
+      "filename": "O.S.C.rbm",
+      "title": "O.S.C.",
+      "author": "George Karampatsos",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
       "filename": "OMEGA.rbm",
       "title": "OMEGA",
       "author": "Unknown",
@@ -1083,6 +1156,14 @@
       "tags": ["themed", "industrial", "gaming"]
     },
     {
+      "filename": "quasar_org.rbm",
+      "title": "MNX2010 Quasar",
+      "author": "MNX2010",
+      "year": null,
+      "description": "Drum'n'bass sample set with new 808 and 909 samples and voices; pictures by Orion.",
+      "tags": ["dnb"]
+    },
+    {
       "filename": "RADIUM_A.B.S.U._EDITION.rbm",
       "title": "RADIUM A.B.S.U. EDITION",
       "author": "Unknown",
@@ -1095,6 +1176,14 @@
       "author": "Unknown",
       "year": null,
       "tags": ["experimental"]
+    },
+    {
+      "filename": "RB-AM.rbm",
+      "title": "RB-AM",
+      "author": "RBMForge",
+      "year": null,
+      "description": "1970s funk skin with an 808 kit chopped from the Amen break.",
+      "tags": ["breaks", "funk"]
     },
     {
       "filename": "RB-SEMx.rbm",
@@ -1119,6 +1208,14 @@
       "tags": ["experimental"]
     },
     {
+      "filename": "RBC-64.rbm",
+      "title": "RBC-64",
+      "author": "RBMForge",
+      "year": null,
+      "description": "Breadbin-beige skin with a SID-style chiptune kit for both drum machines.",
+      "tags": ["chiptune", "electronic"]
+    },
+    {
       "filename": "RBillusion.rbm",
       "title": "Rbillusion",
       "author": "Unknown",
@@ -1128,6 +1225,13 @@
     {
       "filename": "ReBasX.rbm",
       "title": "Rebasx",
+      "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "ReBirth 666.rbm",
+      "title": "ReBirth 666",
       "author": "Unknown",
       "year": null,
       "tags": ["experimental"]
@@ -1179,6 +1283,13 @@
       "tags": ["official", "campaign", "dnb", "beta"]
     },
     {
+      "filename": "redgrey-I.rbm",
+      "title": "RedGrey-I",
+      "author": "pmedig",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
       "filename": "ReDirt.rbm",
       "title": "Redirt",
       "author": "Unknown",
@@ -1189,6 +1300,13 @@
       "filename": "redirt_zabo.rbm",
       "title": "Redirt Zabo",
       "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "Redlight.rbm",
+      "title": "Redlight",
+      "author": "Thomas Kaupert",
       "year": null,
       "tags": ["experimental"]
     },
@@ -1230,6 +1348,22 @@
       "tags": ["experimental"]
     },
     {
+      "filename": "Resurrection.rbm",
+      "title": "Resurrection",
+      "author": "RBMForge",
+      "year": null,
+      "description": "New skin and fully synthesised kit: charcoal 808, slate 909, light bassline.",
+      "tags": ["electronic"]
+    },
+    {
+      "filename": "ResurrectionGlitch.rbm",
+      "title": "Resurrection Glitch",
+      "author": "RBMForge",
+      "year": null,
+      "description": "The Resurrection skin and 909 kit with a glitch-digital 808 kit and tunable toms and congas.",
+      "tags": ["experimental", "electronic"]
+    },
+    {
       "filename": "Retro_Funk.rbm",
       "title": "Retro Funk",
       "author": "Unknown",
@@ -1259,6 +1393,13 @@
       "tags": ["808", "experimental", "community-classic"]
     },
     {
+      "filename": "Rhythm.rbm",
+      "title": "Rhythm",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
       "filename": "rrevision_r26[].rbm",
       "title": "Rrevision R26[]",
       "author": "Unknown",
@@ -1273,9 +1414,38 @@
       "tags": ["experimental"]
     },
     {
+      "filename": "Schranz.rbm",
+      "title": "Schranz",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["techno"]
+    },
+    {
       "filename": "senction_birth.rbm",
       "title": "Senction Birth",
       "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "Silvermachine.rbm",
+      "title": "Silvermachine",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["metallic"]
+    },
+    {
+      "filename": "Smooth.rbm",
+      "title": "Smooth (half-beta)",
+      "author": "ThaCnaT",
+      "year": 2001,
+      "description": "The 808 becomes an arpeggio machine with sine piano and acoustic guitar sounds.",
+      "tags": ["piano", "beta"]
+    },
+    {
+      "filename": "Sonic Energy.rbm",
+      "title": "Sonic Energy",
+      "author": "Thomas Kaupert",
       "year": null,
       "tags": ["experimental"]
     },
@@ -1324,6 +1494,29 @@
       "tags": ["experimental"]
     },
     {
+      "filename": "Tape.rbm",
+      "title": "Tape",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "description": "The standard components recorded to cassette tape.",
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "tb-blue_org.rbm",
+      "title": "MNX2010 TB-Blue",
+      "author": "MNX2010",
+      "year": null,
+      "description": "High-quality samples and voice samples in the TB-808.",
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "Techno.rbm",
+      "title": "Techno",
+      "author": "Thomas Kaupert",
+      "year": null,
+      "tags": ["techno"]
+    },
+    {
       "filename": "TechnoBox.rbm",
       "title": "Technobox",
       "author": "Unknown",
@@ -1367,6 +1560,14 @@
       "tags": ["beta", "experimental"]
     },
     {
+      "filename": "TR626 MOD V1.rbm",
+      "title": "MML TR626 MOD V1",
+      "author": "Unknown",
+      "year": null,
+      "description": "Replaces the 808 and 909 sounds with those of the Roland TR-626.",
+      "tags": ["hardware-emulation"]
+    },
+    {
       "filename": "Trancer.rbm",
       "title": "Trancer",
       "author": "Cybernetique",
@@ -1389,9 +1590,40 @@
       "tags": ["experimental"]
     },
     {
+      "filename": "TRC-C4.rbm",
+      "title": "TRC-C4",
+      "author": "TechNiko",
+      "year": null,
+      "description": "\"The Re-Chorder \u2014 Cruel 4\" by TechNiko.",
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "TWO.rbm",
+      "title": "T.W.O",
+      "author": "Supernaut",
+      "year": null,
+      "description": "\"The Wicked One\" by Supernaut.",
+      "tags": ["experimental"]
+    },
+    {
       "filename": "u_Gene.rbm",
       "title": "U Gene",
       "author": "Unknown",
+      "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "ubase.rbm",
+      "title": "ubase",
+      "author": "Unknown",
+      "year": null,
+      "description": "Released as \"sign my guestbook ware\" by its author.",
+      "tags": ["bass"]
+    },
+    {
+      "filename": "Ultraviolet.rbm",
+      "title": "Ultraviolet",
+      "author": "Thomas Kaupert",
       "year": null,
       "tags": ["experimental"]
     },
@@ -1451,6 +1683,14 @@
       "title": "Xt4c2",
       "author": "Unknown",
       "year": null,
+      "tags": ["experimental"]
+    },
+    {
+      "filename": "YellowBirth.rbm",
+      "title": "YellowBirth",
+      "author": "Unknown",
+      "year": null,
+      "description": "A yellow reskin of Trancer.rbm with mostly voice samples in the 808, made with the Azopsoft program.",
       "tags": ["experimental"]
     }
   ]

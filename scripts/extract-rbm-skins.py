@@ -81,7 +81,7 @@ MAX_RBM_BYTES = 20 * 1024 * 1024
 
 # The four official defaults from the ReBirth 2.0.1 CD-ROM, plus a few other
 # mods this site already features by name (history.astro, index.astro) — a
-# small, safe starting set. Run with --all to backfill the rest of the 367.
+# small, safe starting set. Run with --all to backfill the rest of the 399.
 DEFAULT_FILENAMES = [
     "Metallicon.rbm",
     "Orbit2.rbm",

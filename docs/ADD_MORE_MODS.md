@@ -4,7 +4,7 @@
 
 ## Quick Start
 
-The 367 RBM mods are already hosted at `https://storage.1ink.us/rebirth_mods/` and automatically downloadable. The mods in `src/data/mods-metadata.json` are displayed in the featured section; the rest appear in the raw index with a **“Help document this mod”** link.
+The 399 RBM mods are already hosted at `https://storage.1ink.us/rebirth_mods/` and automatically downloadable. The mods in `src/data/mods-metadata.json` are displayed in the featured section; the rest appear in the raw index with a **“Help document this mod”** link.
 
 To add more mods:
 

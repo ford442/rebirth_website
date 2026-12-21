@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-09-21T04:33:38.703221+00:00",
-    "artistCount": 720
+    "generated": "2026-12-20T19:42:47.824512+00:00",
+    "artistCount": 748
   },
   "artists": [
     {
@@ -22,6 +22,19 @@
       ]
     },
     {
+      "slug": "cavey",
+      "name": "Cavey",
+      "aliases": [
+        "Cavey"
+      ],
+      "songCount": 103,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks",
+        "Artists/Cavey",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes"
+      ]
+    },
+    {
       "slug": "rotorkopf",
       "name": "Rotorkopf",
       "aliases": [
@@ -31,17 +44,6 @@
       "songCount": 81,
       "folders": [
         "Artists/Rotorkopf"
-      ]
-    },
-    {
-      "slug": "cavey",
-      "name": "Cavey",
-      "aliases": [
-        "Cavey"
-      ],
-      "songCount": 78,
-      "folders": [
-        "Artists/Cavey"
       ]
     },
     {
@@ -67,7 +69,7 @@
       "aliases": [
         "Cybernetique - 98"
       ],
-      "songCount": 37,
+      "songCount": 38,
       "folders": [
         "By_Source/Archives/ICQ Chat Group",
         "By_Source/Archives/ICQ Chat Server",
@@ -79,7 +81,8 @@
         "Featured_Collections/Contests/Rotorkopf Contest 2",
         "Other_Collections/Rotorkopf 2",
         "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
-        "By_Source/Rebirth_1.5/Rebirth_1.5_Base"
+        "By_Source/Rebirth_1.5/Rebirth_1.5_Base",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs"
       ]
     },
     {
@@ -121,11 +124,12 @@
       "aliases": [
         "<-----DJ Petrolium----->"
       ],
-      "songCount": 26,
+      "songCount": 27,
       "folders": [
         "Monthly_Archive/AUGUST",
         "Monthly_Archive/SEPTEMBER",
-        "Monthly_Archive/JULY"
+        "Monthly_Archive/JULY",
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -134,7 +138,7 @@
       "aliases": [
         "suBLImINaL"
       ],
-      "songCount": 24,
+      "songCount": 25,
       "folders": [
         "Monthly_Archive/OCTOBER",
         "Monthly_Archive/FEBRUARY",
@@ -149,6 +153,7 @@
         "Featured_Collections/MODs/Orbit MOD",
         "Monthly_Archive/JANRUARY",
         "Monthly_Archive/DECEMBER",
+        "Other_Collections/RB-Songs",
         "Monthly_Archive/JUNE",
         "Other_Collections/Freestyle Pack",
         "Monthly_Archive/NOVEMBER"
@@ -376,6 +381,22 @@
       ]
     },
     {
+      "slug": "skyline-br",
+      "name": "SkyLinE\u00ae (BR) \u00dc",
+      "aliases": [
+        "SkyLinE\u00ae (BR) \u00dc"
+      ],
+      "songCount": 13,
+      "folders": [
+        "Other_Collections/RB-Songs",
+        "Monthly_Archive/AUGUST",
+        "By_Source/Rebirth_2.0/Complete",
+        "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
+        "By_Source/Rebirth_2.0/Rebirth 2.0",
+        "Monthly_Archive/SEPTEMBER"
+      ]
+    },
+    {
       "slug": "by-freaky",
       "name": "-- By FREAKY",
       "aliases": [
@@ -437,6 +458,19 @@
       ]
     },
     {
+      "slug": "peff",
+      "name": "Peff",
+      "aliases": [
+        "Peff"
+      ],
+      "songCount": 12,
+      "folders": [
+        "Other_Collections/RB-Songs/peff",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs",
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "rubix",
       "name": "Rubix",
       "aliases": [
@@ -449,21 +483,6 @@
         "Monthly_Archive/SEPTEMBER",
         "Monthly_Archive/OCTOBER 2",
         "Monthly_Archive/JUNE"
-      ]
-    },
-    {
-      "slug": "skyline-br",
-      "name": "SkyLinE \u00ae (BR) \u00dc",
-      "aliases": [
-        "SkyLinE \u00ae (BR) \u00dc"
-      ],
-      "songCount": 12,
-      "folders": [
-        "Monthly_Archive/AUGUST",
-        "By_Source/Rebirth_2.0/Complete",
-        "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
-        "By_Source/Rebirth_2.0/Rebirth 2.0",
-        "Monthly_Archive/SEPTEMBER"
       ]
     },
     {
@@ -599,6 +618,22 @@
       ]
     },
     {
+      "slug": "drop",
+      "name": "DROP",
+      "aliases": [
+        "DROP"
+      ],
+      "songCount": 8,
+      "folders": [
+        "Monthly_Archive/NOVEMBER",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41",
+        "By_Source/Archives/Hotline Archive",
+        "By_Source/Archives/Hotline Server",
+        "Monthly_Archive/JANRUARY",
+        "Featured_Collections/MODs/NordBeat MOD"
+      ]
+    },
+    {
       "slug": "shrimpsfischen",
       "name": "shrimpsfischen",
       "aliases": [
@@ -708,6 +743,23 @@
       "folders": [
         "Monthly_Archive/AUGUST",
         "Monthly_Archive/OCTOBER 2"
+      ]
+    },
+    {
+      "slug": "slice",
+      "name": "SLiCE",
+      "aliases": [
+        "SLiCE"
+      ],
+      "songCount": 7,
+      "folders": [
+        "By_Source/Archives/ICQ_Chat_Group_Extended",
+        "By_Source/Archives/ICQ_Chat_Server_Extended",
+        "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
+        "By_Source/Rebirth_1.5/Rebirth_1.5_Base",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs",
+        "Featured_Collections/MODs/Orbit 2.0 Mod",
+        "Featured_Collections/MODs/Orbit MOD"
       ]
     },
     {
@@ -863,6 +915,22 @@
       ]
     },
     {
+      "slug": "blank",
+      "name": "bLANk",
+      "aliases": [
+        "bLANk"
+      ],
+      "songCount": 6,
+      "folders": [
+        "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
+        "By_Source/Rebirth_1.5/Rebirth_1.5_Base",
+        "By_Source/Rebirth_2.0/Complete",
+        "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
+        "By_Source/Rebirth_2.0/Rebirth 2.0",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs"
+      ]
+    },
+    {
       "slug": "dj-mouse-98-rb2-only",
       "name": "DJ Mouse \u00b498 (RB2 only)",
       "aliases": [
@@ -903,21 +971,6 @@
         "By_Source/Rebirth_2.0/Complete",
         "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
         "By_Source/Rebirth_2.0/Rebirth 2.0"
-      ]
-    },
-    {
-      "slug": "drop",
-      "name": "DROP",
-      "aliases": [
-        "DROP"
-      ],
-      "songCount": 6,
-      "folders": [
-        "Monthly_Archive/NOVEMBER",
-        "By_Source/Archives/Hotline Archive",
-        "By_Source/Archives/Hotline Server",
-        "Monthly_Archive/JANRUARY",
-        "Featured_Collections/MODs/NordBeat MOD"
       ]
     },
     {
@@ -975,22 +1028,6 @@
         "Monthly_Archive/DECEMBER",
         "Monthly_Archive/NOVEMBER",
         "Monthly_Archive/JANRUARY"
-      ]
-    },
-    {
-      "slug": "slice",
-      "name": "SLiCE",
-      "aliases": [
-        "SLiCE"
-      ],
-      "songCount": 6,
-      "folders": [
-        "By_Source/Archives/ICQ_Chat_Group_Extended",
-        "By_Source/Archives/ICQ_Chat_Server_Extended",
-        "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
-        "By_Source/Rebirth_1.5/Rebirth_1.5_Base",
-        "Featured_Collections/MODs/Orbit 2.0 Mod",
-        "Featured_Collections/MODs/Orbit MOD"
       ]
     },
     {
@@ -1065,21 +1102,6 @@
         "By_Source/Archives/ICQ_Chat_Group_Extended",
         "By_Source/Archives/ICQ_Chat_Server_Extended",
         "Monthly_Archive/NOVEMBER"
-      ]
-    },
-    {
-      "slug": "blank",
-      "name": "bLANk",
-      "aliases": [
-        "bLANk"
-      ],
-      "songCount": 5,
-      "folders": [
-        "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
-        "By_Source/Rebirth_1.5/Rebirth_1.5_Base",
-        "By_Source/Rebirth_2.0/Complete",
-        "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
-        "By_Source/Rebirth_2.0/Rebirth 2.0"
       ]
     },
     {
@@ -1323,6 +1345,20 @@
       ]
     },
     {
+      "slug": "circle",
+      "name": "-==-cIRCLE-==- (+)",
+      "aliases": [
+        "-==-cIRCLE-==- (+)"
+      ],
+      "songCount": 4,
+      "folders": [
+        "Monthly_Archive/FEBRUARY",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs",
+        "By_Source/Archives/Hotline Archive",
+        "By_Source/Archives/Hotline Server"
+      ]
+    },
+    {
       "slug": "1-99-by-o",
       "name": "1/99 by O",
       "aliases": [
@@ -1414,6 +1450,17 @@
         "By_Source/Archives/ICQ Chat Server",
         "By_Source/Archives/ICQ_Chat_Group_Extended",
         "By_Source/Archives/ICQ_Chat_Server_Extended"
+      ]
+    },
+    {
+      "slug": "b-e-a-t-productions",
+      "name": "B.E.A.T. Productions",
+      "aliases": [
+        "B.E.A.T. Productions"
+      ],
+      "songCount": 4,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -1563,6 +1610,20 @@
       ]
     },
     {
+      "slug": "ikki-jetset",
+      "name": "ikki jetset   \u00a1\u00a1^__^\u00a1\u00a1",
+      "aliases": [
+        "ikki jetset   \u00a1\u00a1^__^\u00a1\u00a1"
+      ],
+      "songCount": 4,
+      "folders": [
+        "Monthly_Archive/MAY",
+        "Other_Collections/RB-Songs",
+        "Monthly_Archive/APRIL",
+        "Monthly_Archive/AUGUST"
+      ]
+    },
+    {
       "slug": "joe-satriani",
       "name": "Joe Satriani",
       "aliases": [
@@ -1598,6 +1659,19 @@
       "folders": [
         "By_Source/Archives/ICQ_Chat_Group_Extended",
         "By_Source/Archives/ICQ_Chat_Server_Extended",
+        "By_Source/Archives/Hotline Archive",
+        "By_Source/Archives/Hotline Server"
+      ]
+    },
+    {
+      "slug": "mark-snow-peff-edit-mix",
+      "name": "Mark Snow - Peff Edit Mix",
+      "aliases": [
+        "Mark Snow - Peff Edit Mix"
+      ],
+      "songCount": 4,
+      "folders": [
+        "Other_Collections/RB-Songs/peff",
         "By_Source/Archives/Hotline Archive",
         "By_Source/Archives/Hotline Server"
       ]
@@ -1779,6 +1853,19 @@
       ]
     },
     {
+      "slug": "tripped-out-reality",
+      "name": "Tripped Out Reality",
+      "aliases": [
+        "Tripped Out Reality"
+      ],
+      "songCount": 4,
+      "folders": [
+        "Monthly_Archive/DECEMBER",
+        "Monthly_Archive/JANRUARY",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
+      ]
+    },
+    {
       "slug": "veer-use-v2-0",
       "name": "Veer (use v2.0)",
       "aliases": [
@@ -1922,19 +2009,6 @@
         "By_Source/Rebirth_2.0/Complete",
         "By_Source/Rebirth_2.0/Rebirth 2.0 User Uploads",
         "By_Source/Rebirth_2.0/Rebirth 2.0"
-      ]
-    },
-    {
-      "slug": "circle",
-      "name": "-==-cIRCLE-==- (+)",
-      "aliases": [
-        "-==-cIRCLE-==- (+)"
-      ],
-      "songCount": 3,
-      "folders": [
-        "Monthly_Archive/FEBRUARY",
-        "By_Source/Archives/Hotline Archive",
-        "By_Source/Archives/Hotline Server"
       ]
     },
     {
@@ -2130,6 +2204,18 @@
       ]
     },
     {
+      "slug": "dj-luvchile",
+      "name": "DJ LuVcHiLE",
+      "aliases": [
+        "DJ LuVcHiLE"
+      ],
+      "songCount": 3,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs",
+        "Monthly_Archive/JANRUARY"
+      ]
+    },
+    {
       "slug": "dj-a-i",
       "name": "DJ \u00a7+a\u00a7i\u00a7",
       "aliases": [
@@ -2227,19 +2313,6 @@
       ]
     },
     {
-      "slug": "ikki-jetset",
-      "name": "ikki jetset   \u00a1\u00a1^__^\u00a1\u00a1",
-      "aliases": [
-        "ikki jetset   \u00a1\u00a1^__^\u00a1\u00a1"
-      ],
-      "songCount": 3,
-      "folders": [
-        "Monthly_Archive/MAY",
-        "Monthly_Archive/APRIL",
-        "Monthly_Archive/AUGUST"
-      ]
-    },
-    {
       "slug": "jonas",
       "name": "Jonas",
       "aliases": [
@@ -2299,6 +2372,17 @@
       "songCount": 3,
       "folders": [
         "Monthly_Archive/MAY"
+      ]
+    },
+    {
+      "slug": "ravery",
+      "name": "RaVeRy",
+      "aliases": [
+        "RaVeRy"
+      ],
+      "songCount": 3,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -2451,18 +2535,6 @@
         "By_Source/Archives/Hotline Archive",
         "By_Source/Archives/Hotline Server",
         "Monthly_Archive/DECEMBER"
-      ]
-    },
-    {
-      "slug": "tripped-out-reality",
-      "name": "Tripped Out Reality",
-      "aliases": [
-        "Tripped Out Reality"
-      ],
-      "songCount": 3,
-      "folders": [
-        "Monthly_Archive/DECEMBER",
-        "Monthly_Archive/JANRUARY"
       ]
     },
     {
@@ -2845,6 +2917,17 @@
       ]
     },
     {
+      "slug": "deejay-opak-j",
+      "name": "deeJay Opak J.",
+      "aliases": [
+        "deeJay Opak J."
+      ],
+      "songCount": 2,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "destiny-highly-probable-mix-peff",
       "name": "Destiny - highly probable mix - Peff",
       "aliases": [
@@ -2878,17 +2961,6 @@
       "folders": [
         "By_Source/Archives/ICQ_Chat_Group_Extended",
         "By_Source/Archives/ICQ_Chat_Server_Extended"
-      ]
-    },
-    {
-      "slug": "dj-luvchile",
-      "name": "DJ LuVcHILe",
-      "aliases": [
-        "DJ LuVcHILe"
-      ],
-      "songCount": 2,
-      "folders": [
-        "Monthly_Archive/JANRUARY"
       ]
     },
     {
@@ -3260,18 +3332,6 @@
       ]
     },
     {
-      "slug": "mark-snow-peff-edit-mix",
-      "name": "Mark Snow - Peff Edit Mix",
-      "aliases": [
-        "Mark Snow - Peff Edit Mix"
-      ],
-      "songCount": 2,
-      "folders": [
-        "By_Source/Archives/Hotline Archive",
-        "By_Source/Archives/Hotline Server"
-      ]
-    },
-    {
       "slug": "massen-98",
       "name": "Massen 98",
       "aliases": [
@@ -3422,6 +3482,18 @@
       "folders": [
         "By_Source/Rebirth_1.5/Rebirth 1.5 User Uploads",
         "By_Source/Rebirth_1.5/Rebirth_1.5_Base"
+      ]
+    },
+    {
+      "slug": "phatboy-productions",
+      "name": "Phatboy Productions",
+      "aliases": [
+        "Phatboy Productions"
+      ],
+      "songCount": 2,
+      "folders": [
+        "Monthly_Archive/FEBRUARY",
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
       ]
     },
     {
@@ -5162,6 +5234,17 @@
       ]
     },
     {
+      "slug": "by-mike-wood-alphasquad",
+      "name": "by Mike Wood / AlphaSquad",
+      "aliases": [
+        "by Mike Wood / AlphaSquad"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "by-niclas-lundqvist",
       "name": "by Niclas Lundqvist",
       "aliases": [
@@ -5404,6 +5487,28 @@
       ]
     },
     {
+      "slug": "d-j-puffin-stuff",
+      "name": "D.J. Puffin' stuff",
+      "aliases": [
+        "D.J. Puffin' stuff"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002"
+      ]
+    },
+    {
+      "slug": "d4m4g3r",
+      "name": "D4M4G3R",
+      "aliases": [
+        "D4M4G3R"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "death-and-taxes-dj-sonicartist",
       "name": "death and taxes - dj sonicartist",
       "aliases": [
@@ -5580,6 +5685,17 @@
       ]
     },
     {
+      "slug": "dj-loop",
+      "name": "DJ LoOp",
+      "aliases": [
+        "DJ LoOp"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs"
+      ]
+    },
+    {
       "slug": "dj-mac-for-my-love-jasmin",
       "name": "DJ Mac     (for my LOVE - JASMIN)",
       "aliases": [
@@ -5712,6 +5828,28 @@
       ]
     },
     {
+      "slug": "dj-xxxtcy",
+      "name": "Dj XXxtcy",
+      "aliases": [
+        "Dj XXxtcy"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
+      "slug": "dj-elemental",
+      "name": "Dj-Elemental",
+      "aliases": [
+        "Dj-Elemental"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "do-you-see-it-by-timefly",
       "name": "Do you see it!?        by TimeFly",
       "aliases": [
@@ -5767,6 +5905,17 @@
       ]
     },
     {
+      "slug": "edik",
+      "name": "Edik",
+      "aliases": [
+        "Edik"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "electric-birth",
       "name": "Electric Birth",
       "aliases": [
@@ -5800,6 +5949,17 @@
       ]
     },
     {
+      "slug": "empathy",
+      "name": "Empathy",
+      "aliases": [
+        "Empathy"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001"
+      ]
+    },
+    {
       "slug": "enterobacter-99",
       "name": "Enterobacter `99",
       "aliases": [
@@ -5819,6 +5979,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/JANRUARY"
+      ]
+    },
+    {
+      "slug": "eremin-edik",
+      "name": "Eremin Edik",
+      "aliases": [
+        "Eremin Edik"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -6108,6 +6279,17 @@
       ]
     },
     {
+      "slug": "gold-code",
+      "name": "Gold.Code",
+      "aliases": [
+        "Gold.Code"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
+      ]
+    },
+    {
       "slug": "gold-code-vs-dj-denver",
       "name": "Gold.Code vs Dj Denver",
       "aliases": [
@@ -6116,6 +6298,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/JUNE"
+      ]
+    },
+    {
+      "slug": "gold-code-vs-superfresh",
+      "name": "Gold.Code vs SuperFresh",
+      "aliases": [
+        "Gold.Code vs SuperFresh"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
       ]
     },
     {
@@ -6581,6 +6774,17 @@
       ]
     },
     {
+      "slug": "matija",
+      "name": "matija",
+      "aliases": [
+        "matija"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "matt-runquist",
       "name": "Matt Runquist",
       "aliases": [
@@ -6812,6 +7016,17 @@
       ]
     },
     {
+      "slug": "neurotic-the-bilberry",
+      "name": "Neurotic / The Bilberry",
+      "aliases": [
+        "Neurotic / The Bilberry"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "neverhood-by-dj-dojo",
       "name": "Neverhood by DJ DOJO",
       "aliases": [
@@ -6875,6 +7090,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/NOVEMBER"
+      ]
+    },
+    {
+      "slug": "olo",
+      "name": "oLO",
+      "aliases": [
+        "oLO"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -7007,17 +7233,6 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/JUNE"
-      ]
-    },
-    {
-      "slug": "phatboy-productions",
-      "name": "Phatboy Productions",
-      "aliases": [
-        "Phatboy Productions"
-      ],
-      "songCount": 1,
-      "folders": [
-        "Monthly_Archive/FEBRUARY"
       ]
     },
     {
@@ -7274,6 +7489,17 @@
       ]
     },
     {
+      "slug": "rik-j",
+      "name": "RIK J",
+      "aliases": [
+        "RIK J"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "rolando-lupe",
       "name": "Rolando & Lupe",
       "aliases": [
@@ -7348,6 +7574,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/NOVEMBER"
+      ]
+    },
+    {
+      "slug": "sancho",
+      "name": "sancho",
+      "aliases": [
+        "sancho"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -7472,6 +7709,17 @@
       ]
     },
     {
+      "slug": "sebastian-reim",
+      "name": "Sebastian Reim",
+      "aliases": [
+        "Sebastian Reim"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
+      ]
+    },
+    {
       "slug": "shadows-of-another-world-dreams-beyond",
       "name": "Shadows of another World/Dreams Beyond",
       "aliases": [
@@ -7502,6 +7750,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/OCTOBER"
+      ]
+    },
+    {
+      "slug": "shox-edik",
+      "name": "ShoX & Edik",
+      "aliases": [
+        "ShoX & Edik"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -7758,6 +8017,17 @@
       ]
     },
     {
+      "slug": "stress",
+      "name": "STRESS",
+      "aliases": [
+        "STRESS"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
+      ]
+    },
+    {
       "slug": "strobefunnel",
       "name": "strobefunnel",
       "aliases": [
@@ -7799,6 +8069,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/JANRUARY"
+      ]
+    },
+    {
+      "slug": "superfresh",
+      "name": "SuperFresh",
+      "aliases": [
+        "SuperFresh"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
       ]
     },
     {
@@ -7931,6 +8212,17 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/AUGUST"
+      ]
+    },
+    {
+      "slug": "terror-sessions",
+      "name": "TERROR SESSIONS",
+      "aliases": [
+        "TERROR SESSIONS"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs"
       ]
     },
     {
@@ -8396,6 +8688,17 @@
       ]
     },
     {
+      "slug": "wisk-peff",
+      "name": "WiSK & Peff",
+      "aliases": [
+        "WiSK & Peff"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/peff"
+      ]
+    },
+    {
       "slug": "with-a-little-help-from-peff",
       "name": "with a little help from Peff...",
       "aliases": [
@@ -8426,6 +8729,28 @@
       "songCount": 1,
       "folders": [
         "Monthly_Archive/JANRUARY"
+      ]
+    },
+    {
+      "slug": "x-per",
+      "name": "X-per",
+      "aliases": [
+        "X-per"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs"
+      ]
+    },
+    {
+      "slug": "xanax-man",
+      "name": "Xanax Man",
+      "aliases": [
+        "Xanax Man"
+      ],
+      "songCount": 1,
+      "folders": [
+        "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65"
       ]
     },
     {
