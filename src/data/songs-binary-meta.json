@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-09-21T04:33:26.354888+00:00",
+    "generated": "2026-12-20T19:40:38.335237+00:00",
     "inspectBinary": "/home/user/rebirth_website/src/wasm/cpp/build/rbs-inspect",
     "sourceIndex": "src/data/songs-full-index.json",
     "phase": "B",
     "stats": {
-      "ok": 5492,
-      "failed": 118,
+      "ok": 5669,
+      "failed": 120,
       "skippedCache": 385,
       "pending": 0
     }
@@ -50501,6 +50501,1617 @@
       "metaAuthor": null,
       "metaBpm": 130.000137,
       "inspectedAt": "2026-09-21T04:33:26.347928+00:00"
+    },
+    "Other_Collections/RB-Songs/!Acid-Brain-2.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "(c) by Mike Wood / AlphaSquad",
+      "metaBpm": 149.0,
+      "inspectedAt": "2026-12-20T19:40:33.534262+00:00"
+    },
+    "Other_Collections/RB-Songs/339 1e.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 142.000076,
+      "inspectedAt": "2026-12-20T19:40:33.547063+00:00"
+    },
+    "Other_Collections/RB-Songs/Amar_S-CosmicInterludeHourM.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by Jonas \u00a91999 (ReMix by Amar_S)",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:33.557589+00:00"
+    },
+    "Other_Collections/RB-Songs/BCBG.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen RedTop 2.0",
+      "metaAuthor": "by SkyLinE\u00ae (BR) \u00dc",
+      "metaBpm": 133.0,
+      "inspectedAt": "2026-12-20T19:40:33.571453+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/EuroPack/Love.RBS": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:33.585608+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/EuroPack/Mario Rottura - Acidosis (PBE grind).RBS": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 137.000061,
+      "inspectedAt": "2026-12-20T19:40:33.598150+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Acer.RBS": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 146.00032,
+      "inspectedAt": "2026-12-20T19:40:33.609424+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Aldemarin.RBS": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 108.000107,
+      "inspectedAt": "2026-12-20T19:40:33.621066+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Analysis II.RBS": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 115.000031,
+      "inspectedAt": "2026-12-20T19:40:33.641082+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP1.RBS": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:33.660005+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP2.RBS": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 124.000252,
+      "inspectedAt": "2026-12-20T19:40:33.758944+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP3.RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:33.771010+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP4.RBS": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 154.000153,
+      "inspectedAt": "2026-12-20T19:40:33.785431+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/DJ593-Degenerate.RBS": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "(C)1998 MTAK",
+      "metaBpm": 146.0,
+      "inspectedAt": "2026-12-20T19:40:33.798000+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Deep In Space_rmx3.RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Empathy",
+      "metaBpm": 148.0,
+      "inspectedAt": "2026-12-20T19:40:33.816279+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Halogen.RBS": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:33.836326+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Intergalactic Bounce.RBS": {
+      "fileSize": "41K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:33.850655+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Lunce al Matloob.RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:33.861038+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Pink Zone.RBS": {
+      "fileSize": "35K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 137.000061,
+      "inspectedAt": "2026-12-20T19:40:33.874420+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Plan B.RBS": {
+      "fileSize": "45K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:33.886393+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Resort Town 1985.RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:33.997035+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Saw Vs Square.RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.008149+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Set You Free.RBS": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 136.000153,
+      "inspectedAt": "2026-12-20T19:40:34.020626+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Smoking_Red.RBS": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 136.000153,
+      "inspectedAt": "2026-12-20T19:40:34.032089+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Trip Me Up.RBS": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 142.000076,
+      "inspectedAt": "2026-12-20T19:40:34.041998+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/a Riff.RBS": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 160.000427,
+      "inspectedAt": "2026-12-20T19:40:34.052844+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/dafunk3.RBS": {
+      "fileSize": "25K",
+      "parseOk": false,
+      "parseError": "inspect_nonzero:Parse error: Missing Propellerhead SysEx song payload",
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": null,
+      "inspectedAt": "2026-12-20T19:40:34.063263+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/fully relaxed.RBS": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 100.0,
+      "inspectedAt": "2026-12-20T19:40:34.067528+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Birthday3.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 100.0,
+      "inspectedAt": "2026-12-20T19:40:34.075543+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Crusin\u00b4 over Sidney.rbs": {
+      "fileSize": "35K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": null,
+      "metaBpm": 128.0,
+      "inspectedAt": "2026-12-20T19:40:34.088477+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Hunting the brothers.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "by D.J. Puffin' stuff",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:34.182890+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/RUNINGANDROID.RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "\u00a9 by Dacco '98",
+      "metaBpm": 135.0,
+      "inspectedAt": "2026-12-20T19:40:34.200489+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Beautiful Bornholm.RBS": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:34.218158+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/CrankIt (turbo mix)...RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 145.000031,
+      "inspectedAt": "2026-12-20T19:40:34.229747+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Brain Stimulant (PBE).RBS": {
+      "fileSize": "29K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:34.245117+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Low Frequencies (TB-909).RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.258477+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Trance In Warehouse (Orbit).RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.269404+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Un Da Ground Bass'e (Orbit).RBS": {
+      "fileSize": "42K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 200.0,
+      "inspectedAt": "2026-12-20T19:40:34.283294+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Warm Space (Orbit).RBS": {
+      "fileSize": "44K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:34.295816+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Wobbler'O'Matic (Orbit).RBS": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:34.307107+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Enter Eurocorp(Atlantic Accelerator).RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 80.0,
+      "inspectedAt": "2026-12-20T19:40:34.399990+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Gb-I.T..RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 142.000076,
+      "inspectedAt": "2026-12-20T19:40:34.413023+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Goa Style.RBS": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 145.000031,
+      "inspectedAt": "2026-12-20T19:40:34.424770+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/God's sabotage.RBS": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.437249+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/army boots.RBS": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.446216+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/cup o' trance.RBS": {
+      "fileSize": "65K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.456020+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/foam bee - house of jiggy.RBS": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:34.473632+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/stormchaserremix.RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 130.000137,
+      "inspectedAt": "2026-12-20T19:40:34.485790+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/(unfinished) Mudokon Warior.rbs": {
+      "fileSize": "29K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Regulation Issue",
+      "metaAuthor": "Run Abe!!! RUN!!!",
+      "metaBpm": 119.0,
+      "inspectedAt": "2026-12-20T19:40:34.495458+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/(unfinished) the Night of the Cyber Slayer.RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "(c) Cavey 1998",
+      "metaBpm": 240.0,
+      "inspectedAt": "2026-12-20T19:40:34.521419+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Acperience.rbs": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 125.0,
+      "inspectedAt": "2026-12-20T19:40:34.625250+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Arpegiator.RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 126.00013,
+      "inspectedAt": "2026-12-20T19:40:34.661097+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Arpegiator303 (a Vat of Toxic Waste Edit).rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Cavey '98",
+      "metaBpm": 127.0,
+      "inspectedAt": "2026-12-20T19:40:34.683675+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Boilin' Acid (RB-339 edit).RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:34.707003+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Boilin' Acid (TB-909 edit).RBS": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 175.000076,
+      "inspectedAt": "2026-12-20T19:40:34.719882+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Chelyabinsk-65 (98).rbs": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "for Nix's RB-339 - \u00a9 Caveman '98",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:34.733071+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Chelyabinsk-65 (TB-909 edit).RBS": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.756345+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Droids on Acid.RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:34.778560+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Noizy Bee.rbs": {
+      "fileSize": "18K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": "keep fucking up my glass of lemonade",
+      "metaBpm": 170.0,
+      "inspectedAt": "2026-12-20T19:40:34.807422+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Orion - System 2000.rbs": {
+      "fileSize": "32K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Preset Patterns",
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:34.820972+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Rage!!! (RB-339 edit).RBS": {
+      "fileSize": "34K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:34.944390+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/RawAss.RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 128.0,
+      "inspectedAt": "2026-12-20T19:40:34.958789+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51 - redhat remix.rbs": {
+      "fileSize": "44K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen RedTop 2.0",
+      "metaAuthor": "org by caveman - rmx by V7",
+      "metaBpm": 125.0,
+      "inspectedAt": "2026-12-20T19:40:34.970637+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51 - they are in control.rbs": {
+      "fileSize": "101K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "aliens vs humans  battle part 2 ::|::",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:34.987021+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51-theyhavelanded.rbs": {
+      "fileSize": "74K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "aliens vs humans  org by cavey rmx by V7",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.005962+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Boilin' Acid (remix I).RBS": {
+      "fileSize": "29K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:35.023077+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Droids on Acid - xtramix.RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:35.037871+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Rage!!! (remix).RBS": {
+      "fileSize": "52K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:35.052634+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/devil's passion (darkness mix).rbs": {
+      "fileSize": "50K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "AXIOM peace",
+      "metaAuthor": "vodkaseven vs nevesakdov - remix",
+      "metaBpm": 155.0,
+      "inspectedAt": "2026-12-20T19:40:35.062494+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/devil's passion (fallen angel mix).rbs": {
+      "fileSize": "49K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Metallicon+",
+      "metaAuthor": "The Storm Vs Cavey remixed by V7-",
+      "metaBpm": 146.0,
+      "inspectedAt": "2026-12-20T19:40:35.190196+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/The Devil's Passion (HeLL Here, HeLL Yeah!) (2.0.1 Fix).rbs": {
+      "fileSize": "33K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "The Storm Vs Cavey",
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:35.415153+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Wicked Dreams 338.RBS": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:35.469360+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Wicked Dreams 339.RBS": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:35.480503+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AUSBOX-338 !.rbs": {
+      "fileSize": "18K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 142.0,
+      "inspectedAt": "2026-12-20T19:40:35.512867+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AXIOM peace.rbs": {
+      "fileSize": "64K",
+      "parseOk": false,
+      "parseError": "inspect_nonzero:Parse error: TRAK arrangement exceeds the supported bar count",
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": null,
+      "inspectedAt": "2026-12-20T19:40:35.536983+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AXIOM.rbs": {
+      "fileSize": "48K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "AXIOM",
+      "metaAuthor": "Peff",
+      "metaBpm": 132.0,
+      "inspectedAt": "2026-12-20T19:40:35.549897+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Alpha 2.0.rbs": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Alpha 2.0",
+      "metaAuthor": "Peff",
+      "metaBpm": 163.0,
+      "inspectedAt": "2026-12-20T19:40:35.572669+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Anomaly 2.0.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Anomaly 2.0",
+      "metaAuthor": null,
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.605584+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Bone Vibes.rbs": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Bone Vibes",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.636472+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/DJ LuVcHiLE's mANiC bOX.rbs": {
+      "fileSize": "36K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "DJ LuVcHiLE's mANiC bOX",
+      "metaAuthor": "DJ LuVcHiLE",
+      "metaBpm": 125.0,
+      "inspectedAt": "2026-12-20T19:40:35.671478+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/DarkStar.rbs": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "DarkStar",
+      "metaAuthor": null,
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.822617+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Degenerate Oxidized.rbs": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Degenerate Oxidized",
+      "metaAuthor": null,
+      "metaBpm": 108.0,
+      "inspectedAt": "2026-12-20T19:40:35.835349+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Liquid Birth II.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Liquid Birth II",
+      "metaAuthor": null,
+      "metaBpm": 141.0,
+      "inspectedAt": "2026-12-20T19:40:35.855869+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Massen RedTop 2.0.rbs": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen RedTop 2.0",
+      "metaAuthor": "\u00a9by Massen",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.869734+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Massen's MSM 2.0.rbs": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen's MSM 2.0",
+      "metaAuthor": "\u00a9By Massen",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.885135+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Metallicon+.rbs": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Metallicon+",
+      "metaAuthor": "\u00a9 by T.G.ViRUS '98",
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:35.902030+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Orbit 2.0.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": "SLiCE",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:35.921761+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Pitch Black Edition 2.0.rbs": {
+      "fileSize": "38K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "by bLANk",
+      "metaBpm": 152.0,
+      "inspectedAt": "2026-12-20T19:40:35.936369+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/RB-SEMx.rbs": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Peff",
+      "metaBpm": 132.0,
+      "inspectedAt": "2026-12-20T19:40:35.977537+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/ReBas-X.rbs": {
+      "fileSize": "33K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "X-per",
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:36.003373+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/ReBirth illusion.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "ReBirth illusion",
+      "metaAuthor": "DJ LoOp",
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:36.167467+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Regulation Issue.rbs": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Regulation Issue",
+      "metaAuthor": null,
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:36.190851+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/TB-909e mkII b7x7.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 133.0,
+      "inspectedAt": "2026-12-20T19:40:36.214559+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Trancer.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Trancer",
+      "metaAuthor": "\u00a9 Cybernetique - 98",
+      "metaBpm": 130.0,
+      "inspectedAt": "2026-12-20T19:40:36.240367+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/bLADErUNNER.rbs": {
+      "fileSize": "55K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "bLADErUNNER",
+      "metaAuthor": "cIRCLE",
+      "metaBpm": 166.0,
+      "inspectedAt": "2026-12-20T19:40:36.260144+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/minimod IIIc.rbs": {
+      "fileSize": "72K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "minimod IIIc",
+      "metaAuthor": null,
+      "metaBpm": 132.0,
+      "inspectedAt": "2026-12-20T19:40:36.286833+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack14/MS1310-Arrhythmia.RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen's MSM 2.0",
+      "metaAuthor": "(C) 1998 MTAK",
+      "metaBpm": 148.0,
+      "inspectedAt": "2026-12-20T19:40:36.303449+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Ashvradanya.RBS": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "AXIOM peace",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.320035+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Desireless Life.RBS": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Trancer",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 125.0,
+      "inspectedAt": "2026-12-20T19:40:36.331711+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Storms Under Red Skies.RBS": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:36.346630+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Trancending-Paradise.RBS": {
+      "fileSize": "18K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 100.0,
+      "inspectedAt": "2026-12-20T19:40:36.443884+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack26/Burn In Space.RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.460356+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack26/Hostile Debris.RBS": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.475350+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack27/Resident Psycho.RBS": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Poison-Box",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:36.490299+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/BayernBreakbeats.RBS": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "by Drop",
+      "metaBpm": 142.0,
+      "inspectedAt": "2026-12-20T19:40:36.505493+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/Bionic(cut).RBS": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Trancer",
+      "metaAuthor": "by Drop",
+      "metaBpm": 145.0,
+      "inspectedAt": "2026-12-20T19:40:36.519273+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/GreenSpirit.RBS": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "AXIOM peace",
+      "metaAuthor": "Green Spirit \u00a9 1998 by DJ Reflex",
+      "metaBpm": 143.0,
+      "inspectedAt": "2026-12-20T19:40:36.537141+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/PoisonBeat(cut).RBS": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "\u00a9by Drop (the short cut edition)",
+      "metaBpm": 151.0,
+      "inspectedAt": "2026-12-20T19:40:36.550371+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack43/move_it groove-it.RBS": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 130.0,
+      "inspectedAt": "2026-12-20T19:40:36.565299+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Four Seasons of Bass.rbs": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Regulation Issue",
+      "metaAuthor": "\u00a9 Phatboy Productions",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.578316+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC01Plutonium.winter.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Gold.Code",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.677037+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC03To the club.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Gold.Code vs SuperFresh",
+      "metaBpm": 135.0,
+      "inspectedAt": "2026-12-20T19:40:36.690953+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC04Space.Travelr(CD Remix).rbs": {
+      "fileSize": "149K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "SuperFresh",
+      "metaBpm": 135.0,
+      "inspectedAt": "2026-12-20T19:40:36.706733+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Jalic.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen's MSM 2.0",
+      "metaAuthor": "by Sebastian Reim",
+      "metaBpm": 126.0,
+      "inspectedAt": "2026-12-20T19:40:36.734749+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Lavapond.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Trancer",
+      "metaAuthor": "Xanax Man",
+      "metaBpm": 121.0,
+      "inspectedAt": "2026-12-20T19:40:36.749443+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Po'dunk.rbs": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Metallicon+",
+      "metaAuthor": null,
+      "metaBpm": 90.0,
+      "inspectedAt": "2026-12-20T19:40:36.767032+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Trespasser.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": "by Tripped Out Reality",
+      "metaBpm": 132.0,
+      "inspectedAt": "2026-12-20T19:40:36.785128+00:00"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/echoosey.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen's MSM 2.0",
+      "metaAuthor": null,
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:36.798577+00:00"
+    },
+    "Other_Collections/RB-Songs/D4M4G3R-w0h.rbs": {
+      "fileSize": "41K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "D4M4G3R",
+      "metaBpm": 186.0,
+      "inspectedAt": "2026-12-20T19:40:36.820366+00:00"
+    },
+    "Other_Collections/RB-Songs/DJPetrolium-Buffer58.rbs": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Regulation Issue",
+      "metaAuthor": "DJ Petrolium",
+      "metaBpm": 144.0,
+      "inspectedAt": "2026-12-20T19:40:36.838856+00:00"
+    },
+    "Other_Collections/RB-Songs/DJPetrolium-acess.rbs": {
+      "fileSize": "39K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Orbit 2.0",
+      "metaAuthor": "\u00a9 - DJ Petrolium 20\\08\\2001",
+      "metaBpm": 137.0,
+      "inspectedAt": "2026-12-20T19:40:36.943416+00:00"
+    },
+    "Other_Collections/RB-Songs/Dhamika-DarkSideOfTheMoon.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Ambient Goa - Dhamika -2000",
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:36.956937+00:00"
+    },
+    "Other_Collections/RB-Songs/Dj Mike - The Musical Bump.rbs": {
+      "fileSize": "46K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by deeJay Opak J.",
+      "metaBpm": 131.0,
+      "inspectedAt": "2026-12-20T19:40:36.971001+00:00"
+    },
+    "Other_Collections/RB-Songs/DjElemental-AlphaProjekt.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by Dj-Elemental",
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:36.990193+00:00"
+    },
+    "Other_Collections/RB-Songs/DjXXxtacy-silverspoonin.rbs": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "By Dj XXxtcy",
+      "metaBpm": 146.0,
+      "inspectedAt": "2026-12-20T19:40:37.012237+00:00"
+    },
+    "Other_Collections/RB-Songs/EreminEdik-SantraSan.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Edik",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.025036+00:00"
+    },
+    "Other_Collections/RB-Songs/EreminEdik-Yogadance.rbs": {
+      "fileSize": "22K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Eremin Edik",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.040088+00:00"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-CrossOver.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "\u00a9 B.E.A.T. Productions",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.055547+00:00"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-Gone.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "\u00a9 B.E.A.T. Productions",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.073570+00:00"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-SameAll.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "\u00a9 B.E.A.T. Productions",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.088483+00:00"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-VersusTheUniver.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Nord Beat",
+      "metaAuthor": "\u00a9 B.E.A.T. Productions",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.185730+00:00"
+    },
+    "Other_Collections/RB-Songs/LAW-DoubleBarrel.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "\u00a9 05/2001",
+      "metaBpm": 168.0,
+      "inspectedAt": "2026-12-20T19:40:37.205341+00:00"
+    },
+    "Other_Collections/RB-Songs/MagicPulse.RBS": {
+      "fileSize": "24K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.000137,
+      "inspectedAt": "2026-12-20T19:40:37.218982+00:00"
+    },
+    "Other_Collections/RB-Songs/Matija-Newgenerations.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "matija",
+      "metaBpm": 138.0,
+      "inspectedAt": "2026-12-20T19:40:37.230463+00:00"
+    },
+    "Other_Collections/RB-Songs/NiclasLundqvis-Warzoneremix.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "\u00a9 by Niclas Lundqvist 1998",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.249376+00:00"
+    },
+    "Other_Collections/RB-Songs/PeffEdition.rbs": {
+      "fileSize": "45K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "PeffEdition",
+      "metaAuthor": "Peff",
+      "metaBpm": 166.0,
+      "inspectedAt": "2026-12-20T19:40:37.264281+00:00"
+    },
+    "Other_Collections/RB-Songs/Phase1-ElectronicViking.rbs": {
+      "fileSize": "63K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 139.0,
+      "inspectedAt": "2026-12-20T19:40:37.283485+00:00"
+    },
+    "Other_Collections/RB-Songs/RIKJ-Blasted.rbs": {
+      "fileSize": "29K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "By RIK J",
+      "metaBpm": 180.0,
+      "inspectedAt": "2026-12-20T19:40:37.302505+00:00"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-PSYCHOMOVEMENTS.rbs": {
+      "fileSize": "44K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "TERROR SESSIONS",
+      "metaBpm": 182.0,
+      "inspectedAt": "2026-12-20T19:40:37.319617+00:00"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-Rinse.rbs": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "RaVeRy",
+      "metaBpm": 184.0,
+      "inspectedAt": "2026-12-20T19:40:37.338783+00:00"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-edge.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "RaVeRy",
+      "metaBpm": 200.0,
+      "inspectedAt": "2026-12-20T19:40:37.439141+00:00"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-solidblack.rbs": {
+      "fileSize": "36K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "RaVeRy",
+      "metaBpm": 194.0,
+      "inspectedAt": "2026-12-20T19:40:37.452876+00:00"
+    },
+    "Other_Collections/RB-Songs/RaVeRy LAW-DemonsandWizards.rbs": {
+      "fileSize": "33K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "2001 (c)",
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:37.467980+00:00"
+    },
+    "Other_Collections/RB-Songs/ShoXEdik-Aweaking.rbs": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "ShoX & Edik",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.480376+00:00"
+    },
+    "Other_Collections/RB-Songs/Spoton-World war3inspace.rbs": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": null,
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.498749+00:00"
+    },
+    "Other_Collections/RB-Songs/TaftPunk-BringMichDoktor.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 170.0,
+      "inspectedAt": "2026-12-20T19:40:37.511203+00:00"
+    },
+    "Other_Collections/RB-Songs/TheBassFounda-InHellsRideSm.rbs": {
+      "fileSize": "29K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Neurotic / The Bilberry",
+      "metaBpm": 137.0,
+      "inspectedAt": "2026-12-20T19:40:37.526882+00:00"
+    },
+    "Other_Collections/RB-Songs/TheBassFounda-NaturalMeansN.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by pik-ball O'Mezamorph     [14-04-2001]",
+      "metaBpm": 136.0,
+      "inspectedAt": "2026-12-20T19:40:37.543461+00:00"
+    },
+    "Other_Collections/RB-Songs/Xsession-Sonicdecimation.rbs": {
+      "fileSize": "75K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 134.0,
+      "inspectedAt": "2026-12-20T19:40:37.555922+00:00"
+    },
+    "Other_Collections/RB-Songs/djOpaK-hypnOtic.rbs": {
+      "fileSize": "38K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "sancho",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:37.569335+00:00"
+    },
+    "Other_Collections/RB-Songs/djOpaK-tOtaleClipse.rbs": {
+      "fileSize": "46K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by deeJay Opak J.",
+      "metaBpm": 120.0,
+      "inspectedAt": "2026-12-20T19:40:37.681920+00:00"
+    },
+    "Other_Collections/RB-Songs/ikki-deybe.rbs": {
+      "fileSize": "19K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "ikki jetset",
+      "metaBpm": 90.0,
+      "inspectedAt": "2026-12-20T19:40:37.701991+00:00"
+    },
+    "Other_Collections/RB-Songs/jerado-thankgoditsacid.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 70.0,
+      "inspectedAt": "2026-12-20T19:40:37.713616+00:00"
+    },
+    "Other_Collections/RB-Songs/jesuspark-gunjawbite.rbs": {
+      "fileSize": "38K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "\u00a9 jesuspark 1998",
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:37.729361+00:00"
+    },
+    "Other_Collections/RB-Songs/jesuspark-leslzards.rbs": {
+      "fileSize": "64K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "jesuspark\u00a91998",
+      "metaBpm": 143.0,
+      "inspectedAt": "2026-12-20T19:40:37.742733+00:00"
+    },
+    "Other_Collections/RB-Songs/mashsmelo-AnsvarsMattaDust.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 145.0,
+      "inspectedAt": "2026-12-20T19:40:37.759993+00:00"
+    },
+    "Other_Collections/RB-Songs/mashsmelo-Nomansworld.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "By mashsmelo 2000",
+      "metaBpm": 150.0,
+      "inspectedAt": "2026-12-20T19:40:37.774400+00:00"
+    },
+    "Other_Collections/RB-Songs/oLO-Goamrbs.rbs": {
+      "fileSize": "26K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "oLO",
+      "metaBpm": 147.0,
+      "inspectedAt": "2026-12-20T19:40:37.793089+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/6over8.rbs": {
+      "fileSize": "17K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Peff",
+      "metaBpm": 149.0,
+      "inspectedAt": "2026-12-20T19:40:37.807630+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-EHCspHyLeZ.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "by Mark Snow - Peff Edit Mix",
+      "metaBpm": 127.0,
+      "inspectedAt": "2026-12-20T19:40:37.824106+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-canofvibeSR10.rbs": {
+      "fileSize": "25K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Can of Vibe \u00a91999 Peff",
+      "metaBpm": 129.0,
+      "inspectedAt": "2026-12-20T19:40:37.929905+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-epriori.rbs": {
+      "fileSize": "63K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "e-priori - \u00a9 2000 Peff",
+      "metaBpm": 317.0,
+      "inspectedAt": "2026-12-20T19:40:37.944806+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-misplaced.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 124.0,
+      "inspectedAt": "2026-12-20T19:40:37.962593+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/RB2010.rbs": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Pitch Black Edition 2.0",
+      "metaAuthor": "Peff - PBE 2010",
+      "metaBpm": 143.0,
+      "inspectedAt": "2026-12-20T19:40:37.976022+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/ReBirthday.rbs": {
+      "fileSize": "37K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "ReBirthday",
+      "metaAuthor": null,
+      "metaBpm": 116.0,
+      "inspectedAt": "2026-12-20T19:40:37.989940+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/block_ou.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Peff",
+      "metaBpm": 114.0,
+      "inspectedAt": "2026-12-20T19:40:38.004568+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/canofvib.rbs": {
+      "fileSize": "32K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Can of Vibe \u00a91999 Peff",
+      "metaBpm": 129.0,
+      "inspectedAt": "2026-12-20T19:40:38.019541+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/ehcsphyl.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "by Mark Snow - Peff Edit Mix",
+      "metaBpm": 127.0,
+      "inspectedAt": "2026-12-20T19:40:38.034068+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/epriori.rbs": {
+      "fileSize": "55K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Peff",
+      "metaBpm": 326.0,
+      "inspectedAt": "2026-12-20T19:40:38.054949+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/experime.rbs": {
+      "fileSize": "37K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "WiSK & Peff",
+      "metaBpm": 93.0,
+      "inspectedAt": "2026-12-20T19:40:38.082596+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/misplace.rbs": {
+      "fileSize": "21K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Peff",
+      "metaBpm": 124.0,
+      "inspectedAt": "2026-12-20T19:40:38.190818+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/peace4si.rbs": {
+      "fileSize": "28K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "AXIOM peace",
+      "metaAuthor": "Peff",
+      "metaBpm": 166.0,
+      "inspectedAt": "2026-12-20T19:40:38.204857+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/phatmann.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Peff",
+      "metaBpm": 126.0,
+      "inspectedAt": "2026-12-20T19:40:38.218044+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/twylight.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": null,
+      "metaAuthor": "Peff",
+      "metaBpm": 132.0,
+      "inspectedAt": "2026-12-20T19:40:38.234866+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/twylight2.rbs": {
+      "fileSize": "30K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": "Peff",
+      "metaBpm": 136.0,
+      "inspectedAt": "2026-12-20T19:40:38.250901+00:00"
+    },
+    "Other_Collections/RB-Songs/peff/ultrapan303a.rbs": {
+      "fileSize": "20K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Standard ReBirth",
+      "metaAuthor": null,
+      "metaBpm": 160.0,
+      "inspectedAt": "2026-12-20T19:40:38.268333+00:00"
+    },
+    "Other_Collections/RB-Songs/stress-electromagnetic.rbs": {
+      "fileSize": "27K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Poison-Box",
+      "metaAuthor": "STRESS",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:38.285964+00:00"
+    },
+    "Other_Collections/RB-Songs/suBLImINaL-Siege.rbs": {
+      "fileSize": "31K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Massen's MSM 2.0",
+      "metaAuthor": "by suBLImINaL",
+      "metaBpm": 170.0,
+      "inspectedAt": "2026-12-20T19:40:38.302909+00:00"
+    },
+    "Other_Collections/RB-Songs/syrusate-MethXState.rbs": {
+      "fileSize": "23K",
+      "parseOk": true,
+      "parseError": null,
+      "metaTitle": "Poison-Box",
+      "metaAuthor": "\u00a9Syrusate",
+      "metaBpm": 140.0,
+      "inspectedAt": "2026-12-20T19:40:38.319718+00:00"
     }
   }
 }

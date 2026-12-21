@@ -1,6 +1,6 @@
 # Contributing Mod Metadata
 
-The mod archive contains **367 `.rbm` files**. As of the current milestone, **101 mods** have metadata entries with titles and tags; the goal is **200+** over time.
+The mod archive contains **399 `.rbm` files**. As of the current milestone, **232 mods** have metadata entries with titles and tags; the goal is **200+** over time.
 
 ## Quick contribution path
 
@@ -198,7 +198,7 @@ The `--priority` flag surfaces official/default mods and larger files first.
 
 ## CI coverage baseline
 
-`scripts/mod-metadata-baseline.json` stores the minimum documented count (currently **101**). CI runs:
+`scripts/mod-metadata-baseline.json` stores the minimum documented count (currently **200**). CI runs:
 
 ```bash
 python3 scripts/check-mod-metadata.py --priority
@@ -206,7 +206,7 @@ python3 scripts/check-mod-metadata.py --priority
 
 This warns (non-blocking) when:
 
-- Undocumented gaps remain (expected until 367/367)
+- Undocumented gaps remain (expected until 399/399)
 - Documented count **drops below the baseline** (regression)
 
 After a deliberate metadata milestone, update the baseline:
@@ -238,5 +238,5 @@ npm run build
 | Target              | Status     |
 | ------------------- | ---------- |
 | 100 documented mods | Done (101) |
-| 200 documented mods | Next goal  |
-| 367 / full coverage | Long-term  |
+| 200 documented mods | Done (232) |
+| 399 / full coverage | Long-term  |

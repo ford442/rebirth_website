@@ -68,6 +68,17 @@
       "hasMeta": false
     },
     {
+      "filename": "AcidGlyph.rbm",
+      "size": "1.9M",
+      "hasMeta": true,
+      "title": "Acid Glyph",
+      "author": "RBMForge",
+      "tags": [
+        "acid",
+        "electronic"
+      ]
+    },
+    {
       "filename": "AFX_1.rbm",
       "size": "542K",
       "hasMeta": false
@@ -120,6 +131,16 @@
         "experimental",
         "community-classic",
         "version-controlled"
+      ]
+    },
+    {
+      "filename": "AlpJunUV.rbm",
+      "size": "1.9M",
+      "hasMeta": true,
+      "title": "AlpJunUV",
+      "author": "Unknown",
+      "tags": [
+        "dnb"
       ]
     },
     {
@@ -198,6 +219,16 @@
       "filename": "ATOMiK.rbm",
       "size": "2.1M",
       "hasMeta": false
+    },
+    {
+      "filename": "Audio.rbm",
+      "size": "8.8M",
+      "hasMeta": true,
+      "title": "Audio",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "AUSBOX!.rbm",
@@ -341,6 +372,26 @@
       "hasMeta": false
     },
     {
+      "filename": "Black_Steel.rbm",
+      "size": "3.3M",
+      "hasMeta": true,
+      "title": "Black Steel",
+      "author": "Unknown",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
+      "filename": "Black_Steel_2.rbm",
+      "size": "3.7M",
+      "hasMeta": true,
+      "title": "Black Steel 2",
+      "author": "Unknown",
+      "tags": [
+        "version-controlled"
+      ]
+    },
+    {
       "filename": "blackbox.rbm",
       "size": "3.1M",
       "hasMeta": false
@@ -364,6 +415,16 @@
       "filename": "Bluefish[a].rbm",
       "size": "1.9M",
       "hasMeta": false
+    },
+    {
+      "filename": "Bluelight.rbm",
+      "size": "4.0M",
+      "hasMeta": true,
+      "title": "Bluelight",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "BLUENOTE.rbm",
@@ -433,6 +494,16 @@
       "filename": "ChoiceCutz_v1.2.rbm",
       "size": "4.4M",
       "hasMeta": false
+    },
+    {
+      "filename": "Chrome.rbm",
+      "size": "7.6M",
+      "hasMeta": true,
+      "title": "Chrome",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "metallic"
+      ]
     },
     {
       "filename": "Circuit.rbm",
@@ -763,6 +834,17 @@
       ]
     },
     {
+      "filename": "Futuregrapher 707 Mod.rbm",
+      "size": "4.2M",
+      "hasMeta": true,
+      "title": "707 Mod",
+      "author": "Futuregrapher",
+      "tags": [
+        "707",
+        "hardware-emulation"
+      ]
+    },
+    {
       "filename": "Gaia.rbm",
       "size": "4.2M",
       "hasMeta": false
@@ -776,6 +858,16 @@
       "filename": "Ghetto_Technics.rbm",
       "size": "2.7M",
       "hasMeta": false
+    },
+    {
+      "filename": "Ghoster PatchE.rbm",
+      "size": "3.0M",
+      "hasMeta": true,
+      "title": "Ghoster PatchE",
+      "author": "Unknown",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "Groove_engine.rbm",
@@ -1396,6 +1488,16 @@
       "hasMeta": false
     },
     {
+      "filename": "O.S.C.rbm",
+      "size": "2.8M",
+      "hasMeta": true,
+      "title": "O.S.C.",
+      "author": "George Karampatsos",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "OMEGA.rbm",
       "size": "6.7M",
       "hasMeta": true,
@@ -1754,6 +1856,16 @@
       "hasMeta": false
     },
     {
+      "filename": "quasar_org.rbm",
+      "size": "5.1M",
+      "hasMeta": true,
+      "title": "MNX2010 Quasar",
+      "author": "MNX2010",
+      "tags": [
+        "dnb"
+      ]
+    },
+    {
       "filename": "qup.rbm",
       "size": "1.2M",
       "hasMeta": false
@@ -1794,6 +1906,17 @@
       "hasMeta": false
     },
     {
+      "filename": "RB-AM.rbm",
+      "size": "1.7M",
+      "hasMeta": true,
+      "title": "RB-AM",
+      "author": "RBMForge",
+      "tags": [
+        "breaks",
+        "funk"
+      ]
+    },
+    {
       "filename": "RB-SEMx.rbm",
       "size": "2.0M",
       "hasMeta": true,
@@ -1829,6 +1952,17 @@
       "filename": "RB_Pitchshifter.rbm",
       "size": "3.6M",
       "hasMeta": false
+    },
+    {
+      "filename": "RBC-64.rbm",
+      "size": "2.3M",
+      "hasMeta": true,
+      "title": "RBC-64",
+      "author": "RBMForge",
+      "tags": [
+        "chiptune",
+        "electronic"
+      ]
     },
     {
       "filename": "RBerv.rbm",
@@ -1869,6 +2003,16 @@
       "filename": "ReBasX.rbm",
       "size": "3.4M",
       "hasMeta": false
+    },
+    {
+      "filename": "ReBirth 666.rbm",
+      "size": "386K",
+      "hasMeta": true,
+      "title": "ReBirth 666",
+      "author": "Unknown",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "ReBirth_One.rbm",
@@ -1941,6 +2085,16 @@
       ]
     },
     {
+      "filename": "redgrey-I.rbm",
+      "size": "2.4M",
+      "hasMeta": true,
+      "title": "RedGrey-I",
+      "author": "pmedig",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "redi.rbm",
       "size": "3.3M",
       "hasMeta": false
@@ -1954,6 +2108,16 @@
       "filename": "redirt_zabo.rbm",
       "size": "3.9M",
       "hasMeta": false
+    },
+    {
+      "filename": "Redlight.rbm",
+      "size": "4.2M",
+      "hasMeta": true,
+      "title": "Redlight",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "RedShift.rbm",
@@ -1997,6 +2161,27 @@
       "filename": "remix.rbm",
       "size": "4.9M",
       "hasMeta": false
+    },
+    {
+      "filename": "Resurrection.rbm",
+      "size": "2.2M",
+      "hasMeta": true,
+      "title": "Resurrection",
+      "author": "RBMForge",
+      "tags": [
+        "electronic"
+      ]
+    },
+    {
+      "filename": "ResurrectionGlitch.rbm",
+      "size": "3.0M",
+      "hasMeta": true,
+      "title": "Resurrection Glitch",
+      "author": "RBMForge",
+      "tags": [
+        "experimental",
+        "electronic"
+      ]
     },
     {
       "filename": "Retro_Funk.rbm",
@@ -2056,6 +2241,16 @@
       "hasMeta": false
     },
     {
+      "filename": "Rhythm.rbm",
+      "size": "4.4M",
+      "hasMeta": true,
+      "title": "Rhythm",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "RMX.rbm",
       "size": "3.2M",
       "hasMeta": false
@@ -2086,6 +2281,16 @@
       "hasMeta": false
     },
     {
+      "filename": "Schranz.rbm",
+      "size": "3.8M",
+      "hasMeta": true,
+      "title": "Schranz",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "techno"
+      ]
+    },
+    {
       "filename": "senction_birth.rbm",
       "size": "4.8M",
       "hasMeta": false
@@ -2111,6 +2316,27 @@
       "hasMeta": false
     },
     {
+      "filename": "Silvermachine.rbm",
+      "size": "3.3M",
+      "hasMeta": true,
+      "title": "Silvermachine",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "metallic"
+      ]
+    },
+    {
+      "filename": "Smooth.rbm",
+      "size": "3.0M",
+      "hasMeta": true,
+      "title": "Smooth (half-beta)",
+      "author": "ThaCnaT",
+      "tags": [
+        "piano",
+        "beta"
+      ]
+    },
+    {
       "filename": "snapCrackler.rbm",
       "size": "1.2M",
       "hasMeta": false
@@ -2119,6 +2345,16 @@
       "filename": "SoftBlue.rbm",
       "size": "3.0M",
       "hasMeta": false
+    },
+    {
+      "filename": "Sonic Energy.rbm",
+      "size": "5.8M",
+      "hasMeta": true,
+      "title": "Sonic Energy",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "Sonor.rbm",
@@ -2205,6 +2441,16 @@
       "hasMeta": false
     },
     {
+      "filename": "Tape.rbm",
+      "size": "2.9M",
+      "hasMeta": true,
+      "title": "Tape",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "TB-909e_mkII.rbm",
       "size": "2.2M",
       "hasMeta": false
@@ -2215,9 +2461,29 @@
       "hasMeta": false
     },
     {
+      "filename": "tb-blue_org.rbm",
+      "size": "2.9M",
+      "hasMeta": true,
+      "title": "MNX2010 TB-Blue",
+      "author": "MNX2010",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "TB-CodeVoder.rbm",
       "size": "2.1M",
       "hasMeta": false
+    },
+    {
+      "filename": "Techno.rbm",
+      "size": "3.7M",
+      "hasMeta": true,
+      "title": "Techno",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "techno"
+      ]
     },
     {
       "filename": "Techno_Box_II.rbm",
@@ -2288,6 +2554,16 @@
       "hasMeta": false
     },
     {
+      "filename": "TR626 MOD V1.rbm",
+      "size": "2.0M",
+      "hasMeta": true,
+      "title": "MML TR626 MOD V1",
+      "author": "Unknown",
+      "tags": [
+        "hardware-emulation"
+      ]
+    },
+    {
       "filename": "Tracy2[a].rbm",
       "size": "2.6M",
       "hasMeta": false
@@ -2320,6 +2596,16 @@
       "hasMeta": false
     },
     {
+      "filename": "TRC-C4.rbm",
+      "size": "3.2M",
+      "hasMeta": true,
+      "title": "TRC-C4",
+      "author": "TechNiko",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "TreeBirth.rbm",
       "size": "2.1M",
       "hasMeta": false
@@ -2330,9 +2616,39 @@
       "hasMeta": false
     },
     {
+      "filename": "TWO.rbm",
+      "size": "3.5M",
+      "hasMeta": true,
+      "title": "T.W.O",
+      "author": "Supernaut",
+      "tags": [
+        "experimental"
+      ]
+    },
+    {
       "filename": "u_Gene.rbm",
       "size": "4.2M",
       "hasMeta": false
+    },
+    {
+      "filename": "ubase.rbm",
+      "size": "2.3M",
+      "hasMeta": true,
+      "title": "ubase",
+      "author": "Unknown",
+      "tags": [
+        "bass"
+      ]
+    },
+    {
+      "filename": "Ultraviolet.rbm",
+      "size": "3.2M",
+      "hasMeta": true,
+      "title": "Ultraviolet",
+      "author": "Thomas Kaupert",
+      "tags": [
+        "experimental"
+      ]
     },
     {
       "filename": "Unleasher.rbm",
@@ -2479,6 +2795,16 @@
       "filename": "xt4c_b.rbm",
       "size": "3.0M",
       "hasMeta": false
+    },
+    {
+      "filename": "YellowBirth.rbm",
+      "size": "6.6M",
+      "hasMeta": true,
+      "title": "YellowBirth",
+      "author": "Unknown",
+      "tags": [
+        "experimental"
+      ]
     }
   ],
   "total": 367,

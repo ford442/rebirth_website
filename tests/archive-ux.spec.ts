@@ -31,7 +31,8 @@ test('song index search loads and filters results', async ({ page }) => {
   expect((await indexResponse).ok()).toBe(true);
   await expect(page.locator('#songCount')).not.toHaveText('Loading index…');
   await page.locator('#songSearch').fill('cavey');
-  await expect(page.locator('#songCount')).toContainText('files');
+  // A broad term passes the result cap, which words the counter differently.
+  await expect(page.locator('#songCount')).toContainText(/of [\d,]+ files|[\d,]+ matches/);
   await expect(page.locator('#songResults')).toContainText(/cavey/i);
   await page.locator('#songSearch').fill('zzqxvnonexistent');
   await expect(page.locator('#songCount')).toContainText('0 of');

@@ -5,12 +5,12 @@
     "adr": "docs/adr/0001-archive-hosting-split.md",
     "blobStore": ".mirror/blobs/sha256",
     "stats": {
-      "paths": 6035,
+      "paths": 6246,
       "uniqueBlobs": 58,
       "mirrored": 0,
       "localCore": 66,
       "dead": 0,
-      "remote": 5969,
+      "remote": 6180,
       "bytesUnique": 1475943
     }
   },
@@ -78469,6 +78469,2960 @@
       "localPath": "archive/rbm-skins/u_gene/12564.jpg",
       "error": null,
       "fileSize": null
+    },
+    "rbm-mods/AcidGlyph.rbm": {
+      "kind": "rbm",
+      "sha256": "6cd5512ebe6e0b310cd76b51c1c72b03e6a751959294e80c3223a5d738aab903",
+      "bytes": 1949718,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/AcidGlyph.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "1.9M"
+    },
+    "rbm-mods/AlpJunUV.rbm": {
+      "kind": "rbm",
+      "sha256": "f271363efd600a30de521dd3aec7546d2bfea74e3304fe94ccdbc82e51db6bcc",
+      "bytes": 1961296,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/AlpJunUV.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "1.9M"
+    },
+    "rbm-mods/Audio.rbm": {
+      "kind": "rbm",
+      "sha256": "7b641693faa359a5e04a0db3ce3ccfefbce175c4742191652d600beafe270608",
+      "bytes": 9188914,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Audio.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "8.8M"
+    },
+    "rbm-mods/Black_Steel.rbm": {
+      "kind": "rbm",
+      "sha256": "70b3f62e48e8bc23c6e8af649e5bc9e7ed2f8882a33d5381b84744c8220e41d3",
+      "bytes": 3447772,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Black_Steel.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.3M"
+    },
+    "rbm-mods/Black_Steel_2.rbm": {
+      "kind": "rbm",
+      "sha256": "fc23c47b0f142ded9c3741f4d2e15ccf9987b7fd40d760b18a1ecfd65d007f3d",
+      "bytes": 3885096,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Black_Steel_2.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.7M"
+    },
+    "rbm-mods/Bluelight.rbm": {
+      "kind": "rbm",
+      "sha256": "25bfd52d2e510dedf120946b5d28fba8ff486dc8e915124eba1ce0034eb87a83",
+      "bytes": 4145614,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Bluelight.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "4.0M"
+    },
+    "rbm-mods/Chrome.rbm": {
+      "kind": "rbm",
+      "sha256": "5b639d82988c5d57d67287f251f97d0b97ac48ac4fa695e9868b9cae20661368",
+      "bytes": 7998918,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Chrome.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "7.6M"
+    },
+    "rbm-mods/Futuregrapher 707 Mod.rbm": {
+      "kind": "rbm",
+      "sha256": "f6b1f7569f3fb5b636903bcfc2803037d42d0103413ad86a151a1d6fcb65db66",
+      "bytes": 4373596,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Futuregrapher%20707%20Mod.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "4.2M"
+    },
+    "rbm-mods/Ghoster PatchE.rbm": {
+      "kind": "rbm",
+      "sha256": "e1119f89c87872e1c6106fc6bfee99ccdf3fb0eecc3168adc834887397112cd2",
+      "bytes": 3151306,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Ghoster%20PatchE.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.0M"
+    },
+    "rbm-mods/O.S.C.rbm": {
+      "kind": "rbm",
+      "sha256": "5d29cce649b6a8c4bf60dce6b2bd67049ec1f43f2a51670f1a0d15581f5f5c53",
+      "bytes": 2891578,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/O.S.C.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.8M"
+    },
+    "rbm-mods/quasar_org.rbm": {
+      "kind": "rbm",
+      "sha256": "f4ab5ba6b095752adeb9133c1498b528c531b53e27593e92a40bc44531afb765",
+      "bytes": 5358530,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/quasar_org.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "5.1M"
+    },
+    "rbm-mods/RB-AM.rbm": {
+      "kind": "rbm",
+      "sha256": "70413b062ba9eb3c6dbca3c818bc75af5f5f6f5f10adf17ede878e7ff46fe5aa",
+      "bytes": 1829224,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/RB-AM.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "1.7M"
+    },
+    "rbm-mods/RBC-64.rbm": {
+      "kind": "rbm",
+      "sha256": "ffc6c324738ca176eb7acdb8077308cfea12b250c5802b1f4abffb1424f7e1fa",
+      "bytes": 2366800,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/RBC-64.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.3M"
+    },
+    "rbm-mods/ReBirth 666.rbm": {
+      "kind": "rbm",
+      "sha256": "0b7734b747d01c42630c44d8780a6edbcbc1a6272ada8e0376d8d238dcdc5566",
+      "bytes": 395378,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/ReBirth%20666.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "386K"
+    },
+    "rbm-mods/redgrey-I.rbm": {
+      "kind": "rbm",
+      "sha256": "210c314e52d01846d29f0233aa2c3c501f155c8d030b32a470708036172b0342",
+      "bytes": 2544596,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/redgrey-I.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.4M"
+    },
+    "rbm-mods/Redlight.rbm": {
+      "kind": "rbm",
+      "sha256": "2444d49a968224651d85987afeeaa073da7d4b61595b41453a8138812e90ca01",
+      "bytes": 4395730,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Redlight.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "4.2M"
+    },
+    "rbm-mods/Resurrection.rbm": {
+      "kind": "rbm",
+      "sha256": "2bc143b46fd5b24fd42c4bc15707622f53067a7b9b6131d5c0e42e8fc4163156",
+      "bytes": 2316018,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Resurrection.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.2M"
+    },
+    "rbm-mods/ResurrectionGlitch.rbm": {
+      "kind": "rbm",
+      "sha256": "d018882b183936b3cca65ec24fd2ea8be04a63b2452e27032cba223d5ea63d30",
+      "bytes": 3168932,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/ResurrectionGlitch.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.0M"
+    },
+    "rbm-mods/Rhythm.rbm": {
+      "kind": "rbm",
+      "sha256": "6ef17c33753634d2eb959051e910778e55d6cac2debe684dd4f06ac5d3ef6457",
+      "bytes": 4599714,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Rhythm.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "4.4M"
+    },
+    "rbm-mods/Schranz.rbm": {
+      "kind": "rbm",
+      "sha256": "84f376734b66924cc311869fc259966a8773950d10b5575f7cb1e670e5047454",
+      "bytes": 3960950,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Schranz.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.8M"
+    },
+    "rbm-mods/Silvermachine.rbm": {
+      "kind": "rbm",
+      "sha256": "6d955a615dfc5b7d18eaec5472d617034d5dbb6b439d585c8c802e7737608012",
+      "bytes": 3493692,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Silvermachine.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.3M"
+    },
+    "rbm-mods/Smooth.rbm": {
+      "kind": "rbm",
+      "sha256": "05b5e35061f28e9baa01b82dcdb4e80fcee582e032ca87e630a276aa68fb4794",
+      "bytes": 3146800,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Smooth.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.0M"
+    },
+    "rbm-mods/Sonic Energy.rbm": {
+      "kind": "rbm",
+      "sha256": "b021fb60bf255db2c35f3c7433be646387b00479d76cd4bc5db43762ebcf94ba",
+      "bytes": 6107936,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Sonic%20Energy.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "5.8M"
+    },
+    "rbm-mods/Tape.rbm": {
+      "kind": "rbm",
+      "sha256": "d5aba60b030086824fde2d80f858e6050a984a5f98792d62f1abb6f8f7c4e9e5",
+      "bytes": 3061536,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Tape.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.9M"
+    },
+    "rbm-mods/tb-blue_org.rbm": {
+      "kind": "rbm",
+      "sha256": "3bbd330365350c89d22f960dd079b83cdcd21d1e683f76413acbffc259136a86",
+      "bytes": 3054510,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/tb-blue_org.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.9M"
+    },
+    "rbm-mods/Techno.rbm": {
+      "kind": "rbm",
+      "sha256": "a25266487de170ae85752984536ef88afb0e84164ed6341495121b9c58403440",
+      "bytes": 3868894,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Techno.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.7M"
+    },
+    "rbm-mods/TR626 MOD V1.rbm": {
+      "kind": "rbm",
+      "sha256": "9516221a1593e11cfc46a18181f75f450ab6bc52b2d3b8c67433f8b1c0213937",
+      "bytes": 2055724,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/TR626%20MOD%20V1.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.0M"
+    },
+    "rbm-mods/TRC-C4.rbm": {
+      "kind": "rbm",
+      "sha256": "54d6a9e074f4d1a54ac2d7d1555659bb12ed6ab4a3b8c0d6977dc01c1dcf7abf",
+      "bytes": 3387810,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/TRC-C4.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.2M"
+    },
+    "rbm-mods/TWO.rbm": {
+      "kind": "rbm",
+      "sha256": "3fc24bd5921a79dcd638661a040a60d076d8c04761c92ef94ec51dc865429278",
+      "bytes": 3626238,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/TWO.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.5M"
+    },
+    "rbm-mods/ubase.rbm": {
+      "kind": "rbm",
+      "sha256": "d6546bb308b7c99b5901e0dc153a50cddf884fc2307b75d3a091800f2e1436bc",
+      "bytes": 2450084,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/ubase.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "2.3M"
+    },
+    "rbm-mods/Ultraviolet.rbm": {
+      "kind": "rbm",
+      "sha256": "0e4722f7eb50476506a2239a3d722de3545d044c3aa0e4cb69d8d9125c2a3812",
+      "bytes": 3316100,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/Ultraviolet.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "3.2M"
+    },
+    "rbm-mods/YellowBirth.rbm": {
+      "kind": "rbm",
+      "sha256": "3fc20762af3f4eea705b979b66b1264fbb066ca7e05bd5a32ef94cd3d3dca998",
+      "bytes": 6955044,
+      "firstSeen": "2026-12-20T19:22:20.510257+00:00",
+      "sources": [
+        "https://storage.1ink.us/rebirth_mods/YellowBirth.rbm",
+        "https://github.com/pingw33n/rb-mods"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "6.6M"
+    },
+    "Other_Collections/RB-Songs/!Acid-Brain-2.rbs": {
+      "kind": "rbs",
+      "sha256": "1f40a9e8b3727b90ed0c740064cda87979d0ae1337b055cec675655fa9387974",
+      "bytes": 24266,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/%21Acid-Brain-2.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/339 1e.rbs": {
+      "kind": "rbs",
+      "sha256": "7788cfbf9c62a03a4d32c40664e178fcc2832a5044b5867ebb264ff6c12b5953",
+      "bytes": 24526,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/339%201e.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/Amar_S-CosmicInterludeHourM.rbs": {
+      "kind": "rbs",
+      "sha256": "d462857e1740af23124b4340f97c40a7528cd8b1cd716502901bcba576cf9cf3",
+      "bytes": 23104,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Amar_S-CosmicInterludeHourM.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/BCBG.rbs": {
+      "kind": "rbs",
+      "sha256": "fa5879efae499d39bdcbcd59027a5229fb9e42ea7934ce7789ebfff7bb2950f1",
+      "bytes": 19028,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/BCBG.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/EuroPack/Love.RBS": {
+      "kind": "rbs",
+      "sha256": "1dc21fe935aaa100fb10ed530c3d1cac0746ed977ef5fc1a9e49270f4a93dadd",
+      "bytes": 21393,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/EuroPack/Love.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/EuroPack/Mario Rottura - Acidosis (PBE grind).RBS": {
+      "kind": "rbs",
+      "sha256": "8f314984c1474b9be86f3babe9006bf08a730f5e51bc1bed9e5185cd23e191c0",
+      "bytes": 21477,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/EuroPack/Mario%20Rottura%20-%20Acidosis%20%28PBE%20grind%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Acer.RBS": {
+      "kind": "rbs",
+      "sha256": "05c4f52044aa42985bebae662875df433b10ae64e50caa4f8bfbf4c1e5e092ee",
+      "bytes": 25492,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Acer.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Aldemarin.RBS": {
+      "kind": "rbs",
+      "sha256": "8f12d3e7871d1713a28e8819d222c43db5d51ea0caa655180214cbfbd2fa33b5",
+      "bytes": 21349,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Aldemarin.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Analysis II.RBS": {
+      "kind": "rbs",
+      "sha256": "f5743b372d420dcb3fce95b4125537a6c7b99ff2c90b53ea32fc61881edd7f17",
+      "bytes": 20580,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Analysis%20II.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP1.RBS": {
+      "kind": "rbs",
+      "sha256": "fe13854e8103c7a35d127b900e9d71ca0ce1d3a41835ee6b37eeb75c897b9cf2",
+      "bytes": 27167,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/CP1.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP2.RBS": {
+      "kind": "rbs",
+      "sha256": "f87b26647499edc6a172efe59b91ded5932378b9884b08b0430eeec7c6cd109e",
+      "bytes": 28320,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/CP2.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP3.RBS": {
+      "kind": "rbs",
+      "sha256": "cc400891567514690c00d5077651cb90645c017a1d75207ea981a994de0161ed",
+      "bytes": 27111,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/CP3.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/CP4.RBS": {
+      "kind": "rbs",
+      "sha256": "f39788a331de65ed2aafcf7e0b46f4cf4f6101c8a43b1636fa05b8e70554ea7f",
+      "bytes": 20648,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/CP4.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/DJ593-Degenerate.RBS": {
+      "kind": "rbs",
+      "sha256": "5078ee1610244be86c8b8f93339f60b1eacc72295b346dacc61653381d961169",
+      "bytes": 19918,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/DJ593-Degenerate.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Deep In Space_rmx3.RBS": {
+      "kind": "rbs",
+      "sha256": "438d12649921b137cac8992122a2ec36415aae8b1ea9dff458e5d41d56da980e",
+      "bytes": 22132,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Deep%20In%20Space_rmx3.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Halogen.RBS": {
+      "kind": "rbs",
+      "sha256": "c6e4ab878e570b98bf8fce646a45e2c312248511a4eb9af484b97dcb86aaf1a8",
+      "bytes": 21122,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Halogen.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Intergalactic Bounce.RBS": {
+      "kind": "rbs",
+      "sha256": "788915ac5a36da37ec007efbcfbe5c82381721f1aae5cd832ae0d65a4d69ae41",
+      "bytes": 41948,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Intergalactic%20Bounce.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "41K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Lunce al Matloob.RBS": {
+      "kind": "rbs",
+      "sha256": "4e523cf3133f2a46769dbe78bd012302c373fce343c1e6a9800c31768e473b82",
+      "bytes": 22628,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Lunce%20al%20Matloob.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Pink Zone.RBS": {
+      "kind": "rbs",
+      "sha256": "c4dcc978b4a907a572cc9dcde59ee862b5e102a878e85d9bd283b2c6302a04f6",
+      "bytes": 35459,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Pink%20Zone.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "35K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Plan B.RBS": {
+      "kind": "rbs",
+      "sha256": "6244f243989c2bb657926b4054f3c1379a44f9a0fe353b2023fd62c40b3f4fe7",
+      "bytes": 45746,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Plan%20B.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "45K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Resort Town 1985.RBS": {
+      "kind": "rbs",
+      "sha256": "d1e807b706c58ebe82f65e359df7b6d540c9022d9e17db0441435f29acfb1661",
+      "bytes": 30379,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Resort%20Town%201985.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Saw Vs Square.RBS": {
+      "kind": "rbs",
+      "sha256": "cc6df455e2f1cf62f7e49877ca9437354466c6ac6d73da48b288b26cd7263b65",
+      "bytes": 30931,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Saw%20Vs%20Square.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Set You Free.RBS": {
+      "kind": "rbs",
+      "sha256": "3748fd485d90d76e36846f83fbcf58ea50382d98a73ed5812996c01d0ae682ef",
+      "bytes": 23792,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Set%20You%20Free.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Smoking_Red.RBS": {
+      "kind": "rbs",
+      "sha256": "2ea23c13392f5a574f82827be74705b7a4c81515efb01e991839824de7a9c6d5",
+      "bytes": 20285,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Smoking_Red.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/Trip Me Up.RBS": {
+      "kind": "rbs",
+      "sha256": "c7b5fd9150ae039a13852f5ac2bf7a56f58d3b299edc3662fe94645b0f3bc8cd",
+      "bytes": 25382,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/Trip%20Me%20Up.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/a Riff.RBS": {
+      "kind": "rbs",
+      "sha256": "84638cda82d46a1b000aa58c6dcd3909871279c65f3f4c088508154a01d777e0",
+      "bytes": 23405,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/a%20Riff.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/dafunk3.RBS": {
+      "kind": "rbs",
+      "sha256": "aa2388d662a398c432dc75f4fd3953198c738789c326dab5cedc52443b008727",
+      "bytes": 25255,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/dafunk3.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack001/fully relaxed.RBS": {
+      "kind": "rbs",
+      "sha256": "496f2e5aa83193110fab0e363668c3c5c9c118b5cc5bbe33788be2f23928c84d",
+      "bytes": 20942,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack001/fully%20relaxed.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Birthday3.rbs": {
+      "kind": "rbs",
+      "sha256": "27c8bda433366f624d6b19419fd6c9e5ce3c878630079216a99fcb84f79abcde",
+      "bytes": 32022,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack002/Birthday3.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Crusin\u00b4 over Sidney.rbs": {
+      "kind": "rbs",
+      "sha256": "959772b88e81aeb9ca49754d482a6b6c14f0696bba86f4c6e4c807ff71ba33f5",
+      "bytes": 35472,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack002/Crusin%C2%B4%20over%20Sidney.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "35K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/Hunting the brothers.rbs": {
+      "kind": "rbs",
+      "sha256": "4e857b154411a86cd6751c1c58d20dd8f54c301b7c25ec45b5bc4a29bdf9c58c",
+      "bytes": 32196,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack002/Hunting%20the%20brothers.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/FreestylePack002/RUNINGANDROID.RBS": {
+      "kind": "rbs",
+      "sha256": "4384ef3bd1b3195e436565f490ad94a8e8b4b82944fb6e1382b89fc46f8a37ab",
+      "bytes": 24610,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/FreestylePack002/RUNINGANDROID.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Beautiful Bornholm.RBS": {
+      "kind": "rbs",
+      "sha256": "116c71af6daa3c328771252c413ae46c6ef2b057fb40c54384ef81439e0844e0",
+      "bytes": 20213,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Beautiful%20Bornholm.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/CrankIt (turbo mix)...RBS": {
+      "kind": "rbs",
+      "sha256": "75c58b926801611fb0e4a845f4bbdc7403f2d123371cdb8df77fb65565598d03",
+      "bytes": 30662,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/CrankIt%20%28turbo%20mix%29...RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Brain Stimulant (PBE).RBS": {
+      "kind": "rbs",
+      "sha256": "f18f42233bde93170896564ab66c5e4a99eeb9f4634f0549a1add1b60975c6a7",
+      "bytes": 30112,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Brain%20Stimulant%20%28PBE%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "29K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Low Frequencies (TB-909).RBS": {
+      "kind": "rbs",
+      "sha256": "b08ee8640cd1beed76d871701eefe41024c1ea9e300c440b393e3e97c9144ce4",
+      "bytes": 30364,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Low%20Frequencies%20%28TB-909%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Trance In Warehouse (Orbit).RBS": {
+      "kind": "rbs",
+      "sha256": "63aaacefcf8a686087844ea21e91a262f05223d7e487b99748acea1d2a43b904",
+      "bytes": 27005,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Trance%20In%20Warehouse%20%28Orbit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Un Da Ground Bass'e (Orbit).RBS": {
+      "kind": "rbs",
+      "sha256": "ab5f06dca350db185f2172ae4868021b43d283dadecea27c32ea40fd4b550b41",
+      "bytes": 43137,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Un%20Da%20Ground%20Bass%27e%20%28Orbit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "42K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Warm Space (Orbit).RBS": {
+      "kind": "rbs",
+      "sha256": "7d09f7073c5f700602ee55c7b2a96da265a674062d018d8f6fa7bf3544702567",
+      "bytes": 44634,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Warm%20Space%20%28Orbit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "44K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Deliciound - Wobbler'O'Matic (Orbit).RBS": {
+      "kind": "rbs",
+      "sha256": "c4f209dddcf4f89e84e5f34c6a87f0510b806e7013f4b0cf5b77c4948c42d850",
+      "bytes": 25092,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Deliciound%20-%20Wobbler%27O%27Matic%20%28Orbit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Enter Eurocorp(Atlantic Accelerator).RBS": {
+      "kind": "rbs",
+      "sha256": "451abf3ae21eb23bfca13da7a24d4d91578c031ce5d84858ca3990afce29ba71",
+      "bytes": 24200,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Enter%20Eurocorp%28Atlantic%20Accelerator%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Gb-I.T..RBS": {
+      "kind": "rbs",
+      "sha256": "f37a7a753ffd33a370181d439c5a47b0042259a37f406eb7c00cfd836ba0c179",
+      "bytes": 26786,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Gb-I.T..RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/Goa Style.RBS": {
+      "kind": "rbs",
+      "sha256": "de657d8be38637ee8ac1f093cf430d6db5f95d8b00518cce2c7cab0d09b2d6d0",
+      "bytes": 32011,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/Goa%20Style.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/God's sabotage.RBS": {
+      "kind": "rbs",
+      "sha256": "ee956774d70e343b1039f3a2aacb008c726b3f070938360c019f4fea5b93cda8",
+      "bytes": 25596,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/God%27s%20sabotage.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/army boots.RBS": {
+      "kind": "rbs",
+      "sha256": "53cbf403412e64a7414811d4c857ce6210680ea17ad6d5c1179abc2d5f227355",
+      "bytes": 27265,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/army%20boots.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/cup o' trance.RBS": {
+      "kind": "rbs",
+      "sha256": "bbcb6f1d21c3573368f9543ed5a91f4cac2a9eda3b54eb985b5af621217db3c7",
+      "bytes": 66223,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/cup%20o%27%20trance.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "65K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/foam bee - house of jiggy.RBS": {
+      "kind": "rbs",
+      "sha256": "6bd5eb5e8afcf611014e8ec2a30709f6c7ed2e8500f64b1765424ef2ebc3ce01",
+      "bytes": 23405,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/foam%20bee%20-%20house%20of%20jiggy.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Battle of the Best/TrancePack/stormchaserremix.RBS": {
+      "kind": "rbs",
+      "sha256": "8d148d5769d604886f50f828b0a2168f29117ff3355c13f5ded381dfab1935f2",
+      "bytes": 30579,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Battle%20of%20the%20Best/TrancePack/stormchaserremix.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/(unfinished) Mudokon Warior.rbs": {
+      "kind": "rbs",
+      "sha256": "23f15736f9dace243b8ce96b9fcdd0aaafa1ab43e2c545923d0967ec8fef8f73",
+      "bytes": 29308,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/%28unfinished%29%20Mudokon%20Warior.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "29K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/(unfinished) the Night of the Cyber Slayer.RBS": {
+      "kind": "rbs",
+      "sha256": "8dabe840adb91d3edd91d63f65414c7bbfa4d35141699ddc39804a5b6e178073",
+      "bytes": 24458,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/%28unfinished%29%20the%20Night%20of%20the%20Cyber%20Slayer.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Acperience.rbs": {
+      "kind": "rbs",
+      "sha256": "ea3f190943053f58a5dcac91ba8b4efe156c8d9f9cdabf3be42e5a9a6e747336",
+      "bytes": 22868,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Acperience.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Arpegiator.RBS": {
+      "kind": "rbs",
+      "sha256": "1411fc185cd437807fb1b00cace0d7cea0560403e2051bd9744e305f5f385583",
+      "bytes": 22317,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Arpegiator.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Arpegiator303 (a Vat of Toxic Waste Edit).rbs": {
+      "kind": "rbs",
+      "sha256": "fffa1a28879b64d047fb1da8bc024ff0ab6cceca90fc5f9413e9d4a85bace185",
+      "bytes": 21650,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Arpegiator303%20%28a%20Vat%20of%20Toxic%20Waste%20Edit%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Boilin' Acid (RB-339 edit).RBS": {
+      "kind": "rbs",
+      "sha256": "0addcdaaf5a1daf93c7a9b118dea001a5f93503b6899aec07dc379ee54baa384",
+      "bytes": 27121,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Boilin%27%20Acid%20%28RB-339%20edit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Boilin' Acid (TB-909 edit).RBS": {
+      "kind": "rbs",
+      "sha256": "e4b89dee68d8a899644acb73f90cbb06c5fe4ac40454efcc5116143717dfe2da",
+      "bytes": 27167,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Boilin%27%20Acid%20%28TB-909%20edit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Chelyabinsk-65 (98).rbs": {
+      "kind": "rbs",
+      "sha256": "b8695ede35b136c65c5fe31e849b2ed93a6646d5936491b9c6bf2dfa94863c25",
+      "bytes": 23040,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Chelyabinsk-65%20%2898%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Chelyabinsk-65 (TB-909 edit).RBS": {
+      "kind": "rbs",
+      "sha256": "0320af1af59fa9527afa04c8b4ed5bac15832e2a008b9178098cfbee2c89ac47",
+      "bytes": 25114,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Chelyabinsk-65%20%28TB-909%20edit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Droids on Acid.RBS": {
+      "kind": "rbs",
+      "sha256": "9d9e4c16bff2f7942e2a6bd3424ad7a582551c3a58134aae6cc71937d57be932",
+      "bytes": 24126,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Droids%20on%20Acid.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Noizy Bee.rbs": {
+      "kind": "rbs",
+      "sha256": "dc82416ee16d16aba088bbdad434e39c07ddbfb223f48410e43b0e3ade05bb8d",
+      "bytes": 18694,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Noizy%20Bee.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "18K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Orion - System 2000.rbs": {
+      "kind": "rbs",
+      "sha256": "aa484168a7b32e9d7a080eafd2660bfd52368e2bbd9929f459e1b4162ea156e9",
+      "bytes": 32502,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Orion%20-%20System%202000.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "32K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Rage!!! (RB-339 edit).RBS": {
+      "kind": "rbs",
+      "sha256": "85ba22f0ae2b59b5b17d4b2923c1be7c012e08072918328f6cd4c9bc6ca750f5",
+      "bytes": 34754,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Rage%21%21%21%20%28RB-339%20edit%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "34K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/RawAss.RBS": {
+      "kind": "rbs",
+      "sha256": "88bed14f945d37935afd0e82bbc65470bc01a1a3e23c83e252574fd8ee8c8eb1",
+      "bytes": 26385,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/RawAss.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51 - redhat remix.rbs": {
+      "kind": "rbs",
+      "sha256": "cbfdde96e89d23afc4b204ea32de297fc7c80d87a914aae278d59a19c2ce60cb",
+      "bytes": 44586,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Area%2051%20-%20redhat%20remix.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "44K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51 - they are in control.rbs": {
+      "kind": "rbs",
+      "sha256": "2e44c62814465576086b27c685f088bf9f8b0e5e72454bded187649a37f6d6e2",
+      "bytes": 103096,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Area%2051%20-%20they%20are%20in%20control.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "101K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Area 51-theyhavelanded.rbs": {
+      "kind": "rbs",
+      "sha256": "ee52cbf38349f545732c42c78ce328c7d9271f89841cc9c78adb1a685de6820c",
+      "bytes": 76248,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Area%2051-theyhavelanded.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "74K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Boilin' Acid (remix I).RBS": {
+      "kind": "rbs",
+      "sha256": "ebc0b1fa59d3c300847ecb2310713c41425edd1962f8ea2642c542738f89f7ce",
+      "bytes": 29401,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Boilin%27%20Acid%20%28remix%20I%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "29K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Droids on Acid - xtramix.RBS": {
+      "kind": "rbs",
+      "sha256": "3645a519d1ee48502730e216c8edb2e26ba6b826613c621f30c91e3d5054544c",
+      "bytes": 24327,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Droids%20on%20Acid%20-%20xtramix.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/Rage!!! (remix).RBS": {
+      "kind": "rbs",
+      "sha256": "b5e440731d2557d13997db99b9d8fa26309a248ec422fe801865a170f4e5c7af",
+      "bytes": 53462,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/Rage%21%21%21%20%28remix%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "52K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/devil's passion (darkness mix).rbs": {
+      "kind": "rbs",
+      "sha256": "bb4b1d8955d1b58723d228b7290dd7954ba98a09f787210a377dc1ae21462bd8",
+      "bytes": 51562,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/devil%27s%20passion%20%28darkness%20mix%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "50K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/ReMixes/devil's passion (fallen angel mix).rbs": {
+      "kind": "rbs",
+      "sha256": "43e6e213b49d89c1ac270129fb12e810e9aeb90a45d32e6d1b68c9553f733bcb",
+      "bytes": 49898,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/ReMixes/devil%27s%20passion%20%28fallen%20angel%20mix%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "49K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/The Devil's Passion (HeLL Here, HeLL Yeah!) (2.0.1 Fix).rbs": {
+      "kind": "rbs",
+      "sha256": "807ab65ddc13653d46598fb4245ce203e88eeb65ae4124b46bf8e80651f42d79",
+      "bytes": 33862,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/The%20Devil%27s%20Passion%20%28HeLL%20Here%2C%20HeLL%20Yeah%21%29%20%282.0.1%20Fix%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "33K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Wicked Dreams 338.RBS": {
+      "kind": "rbs",
+      "sha256": "0bfe41ee97e1cac4fe1971e12f20942f01b4081e98220c13e96b80b25df8e22e",
+      "bytes": 27733,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Wicked%20Dreams%20338.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey's Tracks/Wicked Dreams 339.RBS": {
+      "kind": "rbs",
+      "sha256": "5781ac0202a059907572792520eec89081c60ace6779988fef4a3d7e3e6155e0",
+      "bytes": 19696,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Cavey%27s%20Tracks/Wicked%20Dreams%20339.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AUSBOX-338 !.rbs": {
+      "kind": "rbs",
+      "sha256": "b491a26a26922f73e996a232d2516f9c6de49c0d285b8e8cdae89b8b4c3a47b5",
+      "bytes": 18688,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/AUSBOX-338%20%21.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "18K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AXIOM peace.rbs": {
+      "kind": "rbs",
+      "sha256": "16715c296f07597ec82268b9c83e5a7c1f20e2e1803da64a48dbe0522f99b623",
+      "bytes": 65308,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/AXIOM%20peace.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "64K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/AXIOM.rbs": {
+      "kind": "rbs",
+      "sha256": "c0026475efd3b2dd4e0b7c975b19cf2d15f7e2eee28f73e5936ce6c4b341a649",
+      "bytes": 49152,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/AXIOM.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "48K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Alpha 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "f59ed0102f6582429f591a14e897c47f468e6c927e4f62a407a1ed38e8d10cce",
+      "bytes": 30442,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Alpha%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Anomaly 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "ee246cce7b8b9e194e6ca86d2160c702aeaa27798675a56520ebddb2a59e1790",
+      "bytes": 21664,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Anomaly%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Bone Vibes.rbs": {
+      "kind": "rbs",
+      "sha256": "78481b9d69d9910702c0d0ffeaa9fba4762efb5c1288550862875eb2a92218ce",
+      "bytes": 17624,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Bone%20Vibes.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/DJ LuVcHiLE's mANiC bOX.rbs": {
+      "kind": "rbs",
+      "sha256": "39de6e5df64d50c04e15c9e0d44a174cb22972b41d23eee7e3e1e8943efe4932",
+      "bytes": 37210,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/DJ%20LuVcHiLE%27s%20mANiC%20bOX.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "36K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/DarkStar.rbs": {
+      "kind": "rbs",
+      "sha256": "622a7896e34e25b9a58327ef3ea8313a09c00f1c2e4c6f613fc12c499e0cacf2",
+      "bytes": 28868,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/DarkStar.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Degenerate Oxidized.rbs": {
+      "kind": "rbs",
+      "sha256": "6deddce4708a85a0a98727bff47161dfdcfcb77ca0f92a12b45cc34db9e8c4ce",
+      "bytes": 26528,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Degenerate%20Oxidized.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Liquid Birth II.rbs": {
+      "kind": "rbs",
+      "sha256": "dda384f6fb18071bbe946418a87836c30133680cd7db9d60d5bfa1e5077b2ae6",
+      "bytes": 21872,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Liquid%20Birth%20II.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Massen RedTop 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "2fbe38dfb725b8629d62c51ae81752a04fc2de0dbb561a98d6b51a283d6f2418",
+      "bytes": 17812,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Massen%20RedTop%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Massen's MSM 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "86c7e7b4fbafff035f4bf95187de705ff8dc76b3b560500a915e2d0f4ec0394b",
+      "bytes": 26944,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Massen%27s%20MSM%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Metallicon+.rbs": {
+      "kind": "rbs",
+      "sha256": "4c602fe438610632fc54fa7711bb0022dcea21e33a21097c9a66308df78b1757",
+      "bytes": 25522,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Metallicon%2B.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Orbit 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "f5c387d1274804c0ba4eaf5fb564c06eb84434a7b60d5964828c04694911de14",
+      "bytes": 21254,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Orbit%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Pitch Black Edition 2.0.rbs": {
+      "kind": "rbs",
+      "sha256": "1d515906ec4ded303ccfd15d870e8b06e6a515ecce29ede86ada1816b2d35fc0",
+      "bytes": 38720,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Pitch%20Black%20Edition%202.0.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "38K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/RB-SEMx.rbs": {
+      "kind": "rbs",
+      "sha256": "507d3958455d35d61bc9e5d70a03b190bdee006779fd05568b1b3771f7ed6547",
+      "bytes": 28774,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/RB-SEMx.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/ReBas-X.rbs": {
+      "kind": "rbs",
+      "sha256": "bc3a5e7b8c3c3fb5a0ad0e38f7775c34af6391e6afbdfdf45f8c2be4c005566a",
+      "bytes": 33488,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/ReBas-X.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "33K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/ReBirth illusion.rbs": {
+      "kind": "rbs",
+      "sha256": "b34326cb0d15388dc8eda857ffe7b433d67bb46127151cf5012404bd1fedd935",
+      "bytes": 20312,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/ReBirth%20illusion.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Regulation Issue.rbs": {
+      "kind": "rbs",
+      "sha256": "c5a5c0d2f6ccf308e993fd99a5cb9f293d8e0e06f75682b4e26d2751acbcfbcc",
+      "bytes": 25310,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Regulation%20Issue.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/TB-909e mkII b7x7.rbs": {
+      "kind": "rbs",
+      "sha256": "08733b430cdffbc7ab2551f21d9ef88b5a7a8d9999275fddc9e04ea1fc8d72b4",
+      "bytes": 24398,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/TB-909e%20mkII%20b7x7.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/Trancer.rbs": {
+      "kind": "rbs",
+      "sha256": "3be1081bd472967791634349a1dba1fabf5b5f81e61988182cbeb50f5f3c228e",
+      "bytes": 18946,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/Trancer.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/bLADErUNNER.rbs": {
+      "kind": "rbs",
+      "sha256": "6c50f736069a393521a31c2c028d7075ba4cf60aeea4bace7e3bab940a72818d",
+      "bytes": 56260,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/bLADErUNNER.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "55K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/Mod Demo Songs/minimod IIIc.rbs": {
+      "kind": "rbs",
+      "sha256": "285ea79bff3c846cf64f6ffe065f40a58d5610d2375de22d8440718332f59d93",
+      "bytes": 74166,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/Mod%20Demo%20Songs/minimod%20IIIc.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "72K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack14/MS1310-Arrhythmia.RBS": {
+      "kind": "rbs",
+      "sha256": "723e232ed85d651f0ec82ae0f0f9d790441ac211cbb53d215e4ce04b917d3f6a",
+      "bytes": 22772,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack14/MS1310-Arrhythmia.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Ashvradanya.RBS": {
+      "kind": "rbs",
+      "sha256": "8f3f29c0aff6b1ec38255a496402d62b65f06000c4d9818825a5c39a4a98baaf",
+      "bytes": 19022,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack25/Ashvradanya.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Desireless Life.RBS": {
+      "kind": "rbs",
+      "sha256": "f5b9dba272b7e7a373365d27f0c077b13c0187642fa1178e5c64362197fcc91d",
+      "bytes": 19692,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack25/Desireless%20Life.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Storms Under Red Skies.RBS": {
+      "kind": "rbs",
+      "sha256": "b778e683fd2f0b7bcbc2a6150fa45e342cead1ede3c4c3a685fb3bb3b5f43112",
+      "bytes": 31204,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack25/Storms%20Under%20Red%20Skies.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack25/Trancending-Paradise.RBS": {
+      "kind": "rbs",
+      "sha256": "8c2224a50ff4127589dacf3e6f47a17574c59bd1f70edf01594494b6fbdf66a1",
+      "bytes": 18826,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack25/Trancending-Paradise.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "18K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack26/Burn In Space.RBS": {
+      "kind": "rbs",
+      "sha256": "8dedd2b3863894386cf23ab1d8d3e42ab371590bffe2e81bc789c6dd051958f4",
+      "bytes": 22084,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack26/Burn%20In%20Space.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack26/Hostile Debris.RBS": {
+      "kind": "rbs",
+      "sha256": "2b7b261d3feac6126b395efed88aac431b1288dbe8477cf9c78118d883c4dac8",
+      "bytes": 17244,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack26/Hostile%20Debris.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack27/Resident Psycho.RBS": {
+      "kind": "rbs",
+      "sha256": "c93728ee1489915de20661252060519a86e11984190d12fa6f30cf412c648138",
+      "bytes": 26536,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack27/Resident%20Psycho.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/BayernBreakbeats.RBS": {
+      "kind": "rbs",
+      "sha256": "3057874e226c2287adcd63a81ab0f12f318e64825f31e5e7a4fca2f41c0c8fa5",
+      "bytes": 17404,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack41/BayernBreakbeats.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/Bionic(cut).RBS": {
+      "kind": "rbs",
+      "sha256": "1c7bb84e36ff1985363811e6a8aa74ab7f313bc7393a57d20d1f781000302b7d",
+      "bytes": 22628,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack41/Bionic%28cut%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/GreenSpirit.RBS": {
+      "kind": "rbs",
+      "sha256": "954c1189c4bd001cf6c11fa4fc9c4a96f9e8f5e19ee10e215c76f8126fdb2473",
+      "bytes": 28818,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack41/GreenSpirit.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack41/PoisonBeat(cut).RBS": {
+      "kind": "rbs",
+      "sha256": "9421afc0eea2dc56d30d71a5db8a9a44ff243e0333ccef8d41de12f1d979d277",
+      "bytes": 23288,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack41/PoisonBeat%28cut%29.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack43/move_it groove-it.RBS": {
+      "kind": "rbs",
+      "sha256": "25798c017847681c598b536fc258045830897420b0be39cd69ea2b4d0415fc93",
+      "bytes": 21498,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack43/move_it%20groove-it.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Four Seasons of Bass.rbs": {
+      "kind": "rbs",
+      "sha256": "847d2a3e37cfe8f26f3403db3ac90cf04b5ec7180e67a8020169c9530fa4b2e4",
+      "bytes": 27020,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/Four%20Seasons%20of%20Bass.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC01Plutonium.winter.rbs": {
+      "kind": "rbs",
+      "sha256": "38f05504ed326f433fc96def9d73ee364d9931aa8d8c7c6a5029691c53c6cf5b",
+      "bytes": 19854,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/GC01Plutonium.winter.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC03To the club.rbs": {
+      "kind": "rbs",
+      "sha256": "1ca4cfe2f0f36530ae24b1ed795602406bce4eca869fbd32925dde752efe671f",
+      "bytes": 24816,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/GC03To%20the%20club.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/GC04Space.Travelr(CD Remix).rbs": {
+      "kind": "rbs",
+      "sha256": "01fa83b0b79cd0f9d357dd3b9374e67ee01f6356d223f9a90ee93e784f7916df",
+      "bytes": 152252,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/GC04Space.Travelr%28CD%20Remix%29.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "149K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Jalic.rbs": {
+      "kind": "rbs",
+      "sha256": "2ded4e5912601ad0d76fd922e844f28e3528ac715b757e022ea9e22745c8a21d",
+      "bytes": 20596,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/Jalic.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Lavapond.rbs": {
+      "kind": "rbs",
+      "sha256": "7765769ffd8087e6d01f6087e72b471462f7e7f8486c021e26db4750875d6c74",
+      "bytes": 23806,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/Lavapond.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Po'dunk.rbs": {
+      "kind": "rbs",
+      "sha256": "8b37d9e2ff2633d85a0da38ca57a59e656a54f00b2ee6d7e614a0f3a5b67d418",
+      "bytes": 22902,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/Po%27dunk.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/Trespasser.rbs": {
+      "kind": "rbs",
+      "sha256": "328293a57a5196040653df5bc4e33e9de48b8cdfcf82a7e3ca0938d95d98b184",
+      "bytes": 23442,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/Trespasser.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth 2.x Songs/Pack65/echoosey.rbs": {
+      "kind": "rbs",
+      "sha256": "de99139147fbc557f92a4ecb20367fc7648e1f753d579172dfd5478594484623",
+      "bytes": 24508,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/CaveysRebirthStuff/ReBirth%202.x%20Songs/Pack65/echoosey.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/D4M4G3R-w0h.rbs": {
+      "kind": "rbs",
+      "sha256": "fddf7045029c8f1816ace51ef11dafbb5032e95e331df3770b9e8bac78d36118",
+      "bytes": 41776,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/D4M4G3R-w0h.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "41K"
+    },
+    "Other_Collections/RB-Songs/DJPetrolium-Buffer58.rbs": {
+      "kind": "rbs",
+      "sha256": "a299aedbb2a533f5fc22ee000663d633b4bb1064d950124f46ec4e917192bd5d",
+      "bytes": 28544,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/DJPetrolium-Buffer58.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/DJPetrolium-acess.rbs": {
+      "kind": "rbs",
+      "sha256": "6ac0bf57f0fdc453a30294508e49739f575fd3c09669b729150b3110746a6a62",
+      "bytes": 40228,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/DJPetrolium-acess.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "39K"
+    },
+    "Other_Collections/RB-Songs/Dhamika-DarkSideOfTheMoon.rbs": {
+      "kind": "rbs",
+      "sha256": "edc0bf5a28b5470b7079a686e89d965212a16ee391f93bdaab9cdd4eb8438e7b",
+      "bytes": 21290,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Dhamika-DarkSideOfTheMoon.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/Dj Mike - The Musical Bump.rbs": {
+      "kind": "rbs",
+      "sha256": "71a65b50140a75838c144b21246152f620a891ad5e76ef7747c60cb028e2bf6b",
+      "bytes": 47262,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Dj%20Mike%20-%20The%20Musical%20Bump.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "46K"
+    },
+    "Other_Collections/RB-Songs/DjElemental-AlphaProjekt.rbs": {
+      "kind": "rbs",
+      "sha256": "d1faddf681db339b3db0b889f04a75c61a44e602e2980ea1e968592925a14373",
+      "bytes": 24416,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/DjElemental-AlphaProjekt.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/DjXXxtacy-silverspoonin.rbs": {
+      "kind": "rbs",
+      "sha256": "8578ecca1bbbd95e85cf676c59bc964ee5a97e3c7e1cb163574976d49ff146ed",
+      "bytes": 24428,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/DjXXxtacy-silverspoonin.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/EreminEdik-SantraSan.rbs": {
+      "kind": "rbs",
+      "sha256": "c1e826cf5b4e34163ee3bf0c447f8f215ec4d54807d65e3516c262dc3275e3f6",
+      "bytes": 23216,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/EreminEdik-SantraSan.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/EreminEdik-Yogadance.rbs": {
+      "kind": "rbs",
+      "sha256": "10cc8e0e8626669b903462917a49cfd64dd945703aec2a2401a7b1296f9da2fb",
+      "bytes": 22128,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/EreminEdik-Yogadance.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "22K"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-CrossOver.rbs": {
+      "kind": "rbs",
+      "sha256": "31c118937a5e600d698b673281a6bc6f5d95e379ba5399af935edb33bbadb2aa",
+      "bytes": 20076,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/KoenHeldens-CrossOver.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-Gone.rbs": {
+      "kind": "rbs",
+      "sha256": "71e5b484d00875999c4458ff5358d44f1fab80f249c069a0ecfcb72fc2279941",
+      "bytes": 19272,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/KoenHeldens-Gone.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-SameAll.rbs": {
+      "kind": "rbs",
+      "sha256": "74ba209d5959e0dce88005e5857387b6e39f6b38bccba59ed3d85f2199f8ea67",
+      "bytes": 21908,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/KoenHeldens-SameAll.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/KoenHeldens-VersusTheUniver.rbs": {
+      "kind": "rbs",
+      "sha256": "d28caeaddbff0b8392004289533855b15c2d10eed0387e85ad0af686b58e330c",
+      "bytes": 21530,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/KoenHeldens-VersusTheUniver.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/LAW-DoubleBarrel.rbs": {
+      "kind": "rbs",
+      "sha256": "143da31d55563378e2715f67060699e2fbfb602446148c5509a51f7ac30201b4",
+      "bytes": 19656,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/LAW-DoubleBarrel.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/MagicPulse.RBS": {
+      "kind": "rbs",
+      "sha256": "2adc2681aeebe881d56174797de1ef99efaec95351dcd461e29ec1a27ce710c2",
+      "bytes": 24451,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/MagicPulse.RBS",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "24K"
+    },
+    "Other_Collections/RB-Songs/Matija-Newgenerations.rbs": {
+      "kind": "rbs",
+      "sha256": "f7bcc80e2759dad2813ac08878ffa3aca01f68e44bbcae782e233f5b1c2ea80f",
+      "bytes": 19878,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Matija-Newgenerations.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/NiclasLundqvis-Warzoneremix.rbs": {
+      "kind": "rbs",
+      "sha256": "320a112b01d69ca245b1e7d20ca3cf36cbab6fb8d02f9b1adca1bc9b12557ff9",
+      "bytes": 23650,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/NiclasLundqvis-Warzoneremix.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/PeffEdition.rbs": {
+      "kind": "rbs",
+      "sha256": "4be86bfcb79f7e830cdec929ec81a5afbcd1d1a660f5f4c57df3c74392586822",
+      "bytes": 45610,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/PeffEdition.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "45K"
+    },
+    "Other_Collections/RB-Songs/Phase1-ElectronicViking.rbs": {
+      "kind": "rbs",
+      "sha256": "af04660654b16b8ddcb67d9ad2f6b17036b614b7838cacf17b4b4894246e276e",
+      "bytes": 64722,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Phase1-ElectronicViking.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "63K"
+    },
+    "Other_Collections/RB-Songs/RIKJ-Blasted.rbs": {
+      "kind": "rbs",
+      "sha256": "cb3d43b71f6354f08bd9656afe166b69b18c6cfc2a1c7e4dd459ce1524a73d2a",
+      "bytes": 30148,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RIKJ-Blasted.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "29K"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-PSYCHOMOVEMENTS.rbs": {
+      "kind": "rbs",
+      "sha256": "c8b1170414425a9d4694c809e24048b8220a01e5f18c74d3f7b6cc6ecbb775b2",
+      "bytes": 45560,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RaVeRY-PSYCHOMOVEMENTS.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "44K"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-Rinse.rbs": {
+      "kind": "rbs",
+      "sha256": "e6f025bb1f8d4b6fdeddd547ceda12478cd6635c5906d488a9e0015c503321ef",
+      "bytes": 30618,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RaVeRY-Rinse.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-edge.rbs": {
+      "kind": "rbs",
+      "sha256": "0c57f72421abec80fc75afb637af37a4e621c03b416ef4d1a65397c838ae770f",
+      "bytes": 31468,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RaVeRY-edge.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/RaVeRY-solidblack.rbs": {
+      "kind": "rbs",
+      "sha256": "f4090c869fd693d8835d2c2777daa4e71c69702e6d1670f82f1fe98098e5e17b",
+      "bytes": 37328,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RaVeRY-solidblack.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "36K"
+    },
+    "Other_Collections/RB-Songs/RaVeRy LAW-DemonsandWizards.rbs": {
+      "kind": "rbs",
+      "sha256": "1a8fdf48c7a8423409bf7a743b8a78833b5ce4ad7b38b104fa463c8463c3432f",
+      "bytes": 34120,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/RaVeRy%20LAW-DemonsandWizards.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "33K"
+    },
+    "Other_Collections/RB-Songs/ShoXEdik-Aweaking.rbs": {
+      "kind": "rbs",
+      "sha256": "be9c96529df61ac6c39f2074f1f3850c3a3363f8f203de8f489876255a48695f",
+      "bytes": 28844,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/ShoXEdik-Aweaking.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/Spoton-World war3inspace.rbs": {
+      "kind": "rbs",
+      "sha256": "778dd8a2a6d9e30544db49780051f20d4e5b48f553c067dcdb98420d229b5349",
+      "bytes": 17358,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Spoton-World%20war3inspace.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/TaftPunk-BringMichDoktor.rbs": {
+      "kind": "rbs",
+      "sha256": "f759fefa1f87ebc89c2b323bd3472c4be71e36fe329d5a233990e0e340bc52ad",
+      "bytes": 23688,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/TaftPunk-BringMichDoktor.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/TheBassFounda-InHellsRideSm.rbs": {
+      "kind": "rbs",
+      "sha256": "2c0e6d8ffbc772c397fcc8a5d0a60b1d27dead5abd312249ca36fda787e2491a",
+      "bytes": 29442,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/TheBassFounda-InHellsRideSm.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "29K"
+    },
+    "Other_Collections/RB-Songs/TheBassFounda-NaturalMeansN.rbs": {
+      "kind": "rbs",
+      "sha256": "a7cd03ff6c670aebbae19741f6cb6ad22f7979b53b628b5c51c1e3ea6719ac59",
+      "bytes": 21808,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/TheBassFounda-NaturalMeansN.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/Xsession-Sonicdecimation.rbs": {
+      "kind": "rbs",
+      "sha256": "a196eccf6eefcd3615a652e143c44a355298afb930f46a4da6baada323082991",
+      "bytes": 76634,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/Xsession-Sonicdecimation.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "75K"
+    },
+    "Other_Collections/RB-Songs/djOpaK-hypnOtic.rbs": {
+      "kind": "rbs",
+      "sha256": "8ee884e238b7711c59b2046ec2c73c6eccc237bef11eaf8341a328138cf39916",
+      "bytes": 39152,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/djOpaK-hypnOtic.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "38K"
+    },
+    "Other_Collections/RB-Songs/djOpaK-tOtaleClipse.rbs": {
+      "kind": "rbs",
+      "sha256": "dfc1524bff4144a37c6219ab71bb3d203a6786fdab5ea989cced479e9062c290",
+      "bytes": 47262,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/djOpaK-tOtaleClipse.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "46K"
+    },
+    "Other_Collections/RB-Songs/ikki-deybe.rbs": {
+      "kind": "rbs",
+      "sha256": "416074a49ff3b65b53961d0d676b89e959da9b3c9626843a04f691a5b7a15c20",
+      "bytes": 19138,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/ikki-deybe.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "19K"
+    },
+    "Other_Collections/RB-Songs/jerado-thankgoditsacid.rbs": {
+      "kind": "rbs",
+      "sha256": "4a84b55d0c7a55eb4672bc8a5bd0a5e60b33b735fd64812390ad333b2e19c2b7",
+      "bytes": 20848,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/jerado-thankgoditsacid.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/jesuspark-gunjawbite.rbs": {
+      "kind": "rbs",
+      "sha256": "b3ebfbb09808fcf9f34bf6f9178ea1ecb4448de3a75f04e73edc043bfcbf0361",
+      "bytes": 38736,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/jesuspark-gunjawbite.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "38K"
+    },
+    "Other_Collections/RB-Songs/jesuspark-leslzards.rbs": {
+      "kind": "rbs",
+      "sha256": "c9775851ee5974017bbdcf3e488b02743b2b3dafdaf90d73e89fdaf489585975",
+      "bytes": 65482,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/jesuspark-leslzards.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "64K"
+    },
+    "Other_Collections/RB-Songs/mashsmelo-AnsvarsMattaDust.rbs": {
+      "kind": "rbs",
+      "sha256": "6860b4fe7168e59ad75473433a575a338f84206aa2d4c40507c675e26f86c2c5",
+      "bytes": 20168,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/mashsmelo-AnsvarsMattaDust.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/mashsmelo-Nomansworld.rbs": {
+      "kind": "rbs",
+      "sha256": "2d743829af8f8358ceb082292ff3eea6d5ad84436ef3387f5bed05f8e352dc8e",
+      "bytes": 32032,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/mashsmelo-Nomansworld.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/oLO-Goamrbs.rbs": {
+      "kind": "rbs",
+      "sha256": "3935fe0b637332f4a96789e9fd88a70eaf750c497db6cc8c97abe1e8b3b1ba52",
+      "bytes": 26286,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/oLO-Goamrbs.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "26K"
+    },
+    "Other_Collections/RB-Songs/peff/6over8.rbs": {
+      "kind": "rbs",
+      "sha256": "89e2f14812482b0e77848bdcd357354a0d317814ccc0cb672370b93f23d5e265",
+      "bytes": 17442,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/6over8.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "17K"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-EHCspHyLeZ.rbs": {
+      "kind": "rbs",
+      "sha256": "78464e5c3d75e6006c0ee80225fea10e49ed084a2da785f70de832b536e4ba9d",
+      "bytes": 23188,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/Peff-EHCspHyLeZ.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-canofvibeSR10.rbs": {
+      "kind": "rbs",
+      "sha256": "6069901011390eaf3625b848154baa8de61cfccc9b3853e93b6ffdf069077695",
+      "bytes": 25458,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/Peff-canofvibeSR10.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "25K"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-epriori.rbs": {
+      "kind": "rbs",
+      "sha256": "b370875a13af46b95dd3377811214a8de44efb4cbe97a8357c1100a98db42f76",
+      "bytes": 64962,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/Peff-epriori.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "63K"
+    },
+    "Other_Collections/RB-Songs/peff/Peff-misplaced.rbs": {
+      "kind": "rbs",
+      "sha256": "003bfba711145f5bdd43be7b4c290b9a98299999251233dfbb7d954263f16c56",
+      "bytes": 21072,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/Peff-misplaced.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/peff/RB2010.rbs": {
+      "kind": "rbs",
+      "sha256": "a33b4a44866d24b479c084ea367a3623e7158bcb5b8e12801a774013f9936ad7",
+      "bytes": 27262,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/RB2010.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/peff/ReBirthday.rbs": {
+      "kind": "rbs",
+      "sha256": "c7a0a7bd043a9f9c08ca3440fa60926b12e997e3432095f53723a0c878ca58bc",
+      "bytes": 38264,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/ReBirthday.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "37K"
+    },
+    "Other_Collections/RB-Songs/peff/block_ou.rbs": {
+      "kind": "rbs",
+      "sha256": "2a36eaeecfcdff1ac5e4c5113258b6a240309aef137fa8f126b725f1bda7a7bf",
+      "bytes": 21144,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/block_ou.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/peff/canofvib.rbs": {
+      "kind": "rbs",
+      "sha256": "a461eced242d9571e31f0217f40ace6da482e61e6223a43011517d5f7c93247c",
+      "bytes": 32960,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/canofvib.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "32K"
+    },
+    "Other_Collections/RB-Songs/peff/ehcsphyl.rbs": {
+      "kind": "rbs",
+      "sha256": "711a97ed0c418b356524b90849b7bb2ec42ed23c59ff6856c42c8db75c6a62e3",
+      "bytes": 23188,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/ehcsphyl.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/peff/epriori.rbs": {
+      "kind": "rbs",
+      "sha256": "cbbb6dbfbca4a6126921b093d2ebd4af8be5c4f73852e2a28846e4d2dfc60737",
+      "bytes": 56306,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/epriori.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "55K"
+    },
+    "Other_Collections/RB-Songs/peff/experime.rbs": {
+      "kind": "rbs",
+      "sha256": "8b27c4292f60156eff01dd65b525b22a98d21165c4b4e84f89139cd9c44606f6",
+      "bytes": 37922,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/experime.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "37K"
+    },
+    "Other_Collections/RB-Songs/peff/misplace.rbs": {
+      "kind": "rbs",
+      "sha256": "b4b4b0b2523169ae0ee9619db9a4603b27dd2005848d2a58c871fb3ef8823288",
+      "bytes": 21072,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/misplace.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "21K"
+    },
+    "Other_Collections/RB-Songs/peff/peace4si.rbs": {
+      "kind": "rbs",
+      "sha256": "7f64b47455f5e1d5b66d0439c919b71634a7183218a45106a295c66217ab2a9f",
+      "bytes": 28350,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/peace4si.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "28K"
+    },
+    "Other_Collections/RB-Songs/peff/phatmann.rbs": {
+      "kind": "rbs",
+      "sha256": "b6b080dcd3186773e29601fe98bc1059b36a80f1256c255b88a977c05c7c91e8",
+      "bytes": 23850,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/phatmann.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
+    },
+    "Other_Collections/RB-Songs/peff/twylight.rbs": {
+      "kind": "rbs",
+      "sha256": "ba54357af73de195c788a09f9a9d986058fcd3e5804b95360c1dec5c26366bb7",
+      "bytes": 31282,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/twylight.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/peff/twylight2.rbs": {
+      "kind": "rbs",
+      "sha256": "681526713ff675d3b439e92cf66a16d956336d3f9619d01aea0379616c991c4c",
+      "bytes": 30978,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/twylight2.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "30K"
+    },
+    "Other_Collections/RB-Songs/peff/ultrapan303a.rbs": {
+      "kind": "rbs",
+      "sha256": "cda1f8a6f73885c98d4c76e865cedd088607ac03c2166a7f4a3a5b0a31cb6e91",
+      "bytes": 20458,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/peff/ultrapan303a.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "20K"
+    },
+    "Other_Collections/RB-Songs/stress-electromagnetic.rbs": {
+      "kind": "rbs",
+      "sha256": "fef230aa17454ce9a383ac3d10c0c906fa5b6f1679b720547854d2fb88a0a585",
+      "bytes": 27970,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/stress-electromagnetic.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "27K"
+    },
+    "Other_Collections/RB-Songs/suBLImINaL-Siege.rbs": {
+      "kind": "rbs",
+      "sha256": "a1596dd77449736450d1868ef562015f1c6ea7612b9e76bb74bcfbfda2d62c87",
+      "bytes": 31254,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/suBLImINaL-Siege.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "31K"
+    },
+    "Other_Collections/RB-Songs/syrusate-MethXState.rbs": {
+      "kind": "rbs",
+      "sha256": "f567626a544fd368634f078152a5fb49eb9b3dcbc5093a1270e21fabc8f7db5e",
+      "bytes": 23194,
+      "firstSeen": "2026-12-20T19:40:17.041193+00:00",
+      "sources": [
+        "https://test.1ink.us/rb338/archive/rbs-songs/Other_Collections/RB-Songs/syrusate-MethXState.rbs",
+        "https://github.com/pingw33n/rb-songs"
+      ],
+      "status": "remote",
+      "localPath": null,
+      "error": null,
+      "fileSize": "23K"
     }
   }
 }

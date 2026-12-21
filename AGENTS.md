@@ -307,8 +307,8 @@ Structured metadata for documented `.rbm` mod files:
 
 Counts are derived, not written down twice: `src/data/archive-stats.ts` computes
 `totalMods` / `documentedMods` / `modCoveragePercent` from these JSON files, and
-every page reads them from there. At the time of writing that is **101
-documented of 367**; run `npm run build` (or read `archive-stats.ts`) rather
+every page reads them from there. At the time of writing that is **232
+documented of 399**; run `npm run build` (or read `archive-stats.ts`) rather
 than trusting a number quoted in prose. `docs/CONTRIBUTING-MODS.md` explains how
 to add more, and `scripts/check-mod-metadata.py` reports the gap.
 
@@ -497,7 +497,7 @@ the checks to require.
 ## Known Gaps & TODOs
 
 1. **External link clarity**: Archive downloads and folder browse links now use the `ExternalLink` component with host labels and `(opens in new tab)` cues.
-2. **Incomplete mod metadata**: most of the 367 indexed mods still lack a `mods-metadata.json` entry (see `archive-stats.ts` for the live count). A GitHub issue template (`.github/ISSUE_TEMPLATE/mod-metadata.yml`) and helper scripts (`check-mod-metadata.py`, `sync-mod-metadata.py`) now exist to close this gap.
+2. **Incomplete mod metadata**: most of the 399 indexed mods still lack a `mods-metadata.json` entry (see `archive-stats.ts` for the live count). A GitHub issue template (`.github/ISSUE_TEMPLATE/mod-metadata.yml`) and helper scripts (`check-mod-metadata.py`, `sync-mod-metadata.py`) now exist to close this gap.
 3. **Empty archive directories**: `public/archive/rbs-songs/` and `public/archive/rbm-mods/` contain only `.gitkeep` files; actual assets are hosted externally.
 4. **WASM module**: Shipping, with a known feature set. Open items are `.rbm` skin rendering, voice calibration, and exposing TRAK automation across Embind (today it survives only the `loadSongFromBytes` path). See `src/wasm/README.md`.
 5. **Test coverage**: Playwright (`tests/`) covers browser/E2E behavior and doctest (`src/wasm/cpp/tests/`) covers the native C++ engine; there is no unit-test layer for the Astro/TS UI code itself.

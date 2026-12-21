@@ -138,7 +138,7 @@ Astro automatically reloads the page when you edit source files.
 
 ### Contributing `.rbm` Mod Files
 
-Most of the 367 archived mods still lack metadata. See [`docs/CONTRIBUTING-MODS.md`](docs/CONTRIBUTING-MODS.md) for the full JSON schema, tag conventions, and workflow.
+Most of the 399 archived mods still lack metadata. See [`docs/CONTRIBUTING-MODS.md`](docs/CONTRIBUTING-MODS.md) for the full JSON schema, tag conventions, and workflow.
 
 Quick path:
 
